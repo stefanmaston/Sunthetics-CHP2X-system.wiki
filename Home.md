@@ -1,4 +1,4 @@
-Welcome to the Sunthetics-CHP2X-system wiki!
+# Welcome to the Sunthetics-CHP2X-system wiki!
 ![Bild 2025-08-18 kl  14 44](https://github.com/user-attachments/assets/6870d07e-fc97-4a4b-b46d-0d9286f97010)
 
 Sunthetics CHP2X system
