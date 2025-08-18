@@ -7,3 +7,4 @@
 [Why is Real World Asset more attractive EN.pdf](https://github.com/user-attachments/files/21843138/Why.is.Real.World.Asset.more.attractive.EN.pdf)
 [Checklist for solar projects.pdf](https://github.com/user-attachments/files/21843315/Checklist.for.solar.projects.pdf)
 [Sunthetics_CHP2X_10x_Efficiency_Report.pdf](https://github.com/user-attachments/files/21843460/Sunthetics_CHP2X_10x_Efficiency_Report.pdf)
+[Sunthetics System Design.pdf](https://github.com/user-attachments/files/21843847/Sunthetics.System.Design.pdf)
