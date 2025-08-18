@@ -16,7 +16,6 @@ Content
 10. Applications and business models
 11. Safety, maintenance and lifecycle costs
 12. Environmental impact and societal benefits
-13. Investment
-[Sunthetics System Design.pdf](https://github.com/user-attachments/files/21843764/Sunthetics.System.Design.pdf)
- and expansion
+13. Investment and expansion
 
+[Sunthetics System Design.pdf](https://github.com/user-attachments/files/21843839/Sunthetics.System.Design.pdf)
