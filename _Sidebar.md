@@ -4,3 +4,6 @@
 [Maston CHP2X module EN datasheet.pdf](https://github.com/user-attachments/files/21834971/Maston.CHP2X.module.EN.datasheet.pdf)
 [Solar-Heat-Worldwide-2025.pdf](https://github.com/user-attachments/files/21835029/Solar-Heat-Worldwide-2025.pdf)
 [Sunthetics_Investor_Deck_Narrative.pdf](https://github.com/user-attachments/files/21836715/Sunthetics_Investor_Deck_Narrative.pdf)
+[Why is Real World Asset more attractive EN.pdf](https://github.com/user-attachments/files/21843138/Why.is.Real.World.Asset.more.attractive.EN.pdf)
+[Checklist for solar projects.pdf](https://github.com/user-attachments/files/21843315/Checklist.for.solar.projects.pdf)
+[Sunthetics_CHP2X_10x_Efficiency_Report.pdf](https://github.com/user-attachments/files/21843460/Sunthetics_CHP2X_10x_Efficiency_Report.pdf)
