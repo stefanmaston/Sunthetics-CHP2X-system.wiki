@@ -13,8 +13,8 @@ Content
 7. The CHP generator and electricity/heat production
 8. System control and the SEAS platform
 9. Module design and container integration
-10.Applications and business models
-11.Safety, maintenance and lifecycle costs
-12.Environmental impact and societal benefits
-13.Investment and expansion
+10. Applications and business models
+11. Safety, maintenance and lifecycle costs
+12. Environmental impact and societal benefits
+13. Investment and expansion
 
