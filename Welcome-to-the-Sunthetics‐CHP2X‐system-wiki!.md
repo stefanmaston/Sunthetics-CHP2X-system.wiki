@@ -18,4 +18,4 @@ Content
 12. Environmental impact and societal benefits
 13. Investment and expansion
 
-[Sunthetics System Design.pdf](https://github.com/user-attachments/files/21843839/Sunthetics.System.Design.pdf)
+
