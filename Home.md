@@ -4,7 +4,7 @@ Sunthetics CHP2X system
 Description of content
 
 Content
-[Sunthetics_Investor_Deck_Narrative.pdf](https://github.com/user-attachments/files/21836681/Sunthetics_Investor_Deck_Narrative.pdf)
+
 
 1.                          Background and purpose of Sunthetics CHP2X
 
