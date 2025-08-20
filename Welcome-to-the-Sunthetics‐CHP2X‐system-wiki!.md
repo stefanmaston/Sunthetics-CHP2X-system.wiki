@@ -70,7 +70,7 @@ The solar heat is stored up to 3-4 days from each sunny day, and when fully char
 
 **3.	Solar fields with supercritical steam power generation**
 
-In a 100% solar operated plant this is a essentlial parameter to consider, also from the perspective that if the Suntehtics CHP2X plants can operate ”off-grid” theres no need to construct a grid feed substation with transformers etc, and this removes a very large cost item from the CAPEX cost as well. And it opens up new possible sites to locate the plants around the planet. This solution enable us to utilize the Sunthetics CHP2X plant in the same way as we operate remote oil and gas fields, and we have now created the first solar equivalent to then oil and gas industry, a ”solar field” that produces energy commodities. 
+In a 100% solar operated plant this is a essential parameter to consider, also from the perspective that if the Sunthetics CHP2X plants can operate ”off-grid” theres no need to construct a grid feed substation with transformers etc, and this removes a very large cost item from the CAPEX cost as well. And it opens up new possible sites to locate the plants around the planet. This solution enable us to utilize the Sunthetics CHP2X plant in the same way as we operate remote oil and gas fields, and we have now created the first solar equivalent to then oil and gas industry, a ”solar field” that produces energy commodities. 
 The solar field sizing is different form all PV systems in a substancial increase of specific power outpout per hectare of land achieved. 
 
 ![Bild 2025-08-20 kl  16 19](https://github.com/user-attachments/assets/9dc234a2-3881-471b-9eeb-d9cb8cf28e7b)
@@ -118,7 +118,11 @@ To use traditional low cost tanks and barrels for storage of solar energy is the
 
 **7.	The CHP generator and electricity/heat production**
 
-We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). For this purpose we developed a series of CHP gensets in three sizes (10-100-1000kW electric power output + up to 10-100-1000kW heat output), that covers a majority of the market all the way from a single family house to a sky scraper, and everything in betsween. The 1MW units could generate more power by connection of several units in parallell, at a cost below traditional gas- or steam turbines. 
+We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). A series of design projects was conducted om different types of engine, turbine and fuel cell based genset technology, and a few of them where designed, patented, manufactured and tested at our company. One of the larger systems in a test room at a 19MW boiler station is below. 
+
+![Bild 2025-08-20 kl  16 00](https://github.com/user-attachments/assets/fa4f39c3-6c7a-41d3-b6e7-ef9523b11318)
+
+For this purpose we developed a series of CHP gensets in three sizes (10-100-1000kW electric power output + up to 10-100-1000kW heat output), that covers a majority of the market all the way from a single family house to a sky scraper, and everything in betsween. The 1MW units could generate more power by connection of several units in parallell, at a cost below traditional gas- or steam turbines. 
  
 ![Bild 2025-08-20 kl  16 29](https://github.com/user-attachments/assets/f6817974-73e9-49de-a970-1d7d5f3e28da)
 
