@@ -42,9 +42,11 @@ We knew by then that we had to develop all the system parts to be able to achiev
 
 And comparing these with many tradtional solar collectors show a remarkable improvement in the power to x system solution when producing solar fuels. We noticed very high performance differences that cannot be ignored in the system design. 
 
-<img width="452" height="267" alt="verkningsrad" src="https://github.com/user-attachments/assets/4a3bcaa6-f8c4-4e9e-89fa-246e30643f61" />
+![Bild 2025-08-20 kl  16 04](https://github.com/user-attachments/assets/c2c5bbcf-236a-4767-a350-f2c355d7f4b0)
 
 At the same time we were developing high temperature steam producing solar panels we were also designing a new generation of hybrid solar panels, as concentrating photovoltaic thermal collectors (CPVT) and this created the Solarus corporation that is a group of companies with international presence today. 
+
+![Bild 2025-08-20 kl  13 29](https://github.com/user-attachments/assets/7105c22a-37a1-4bad-be20-023fbd87b822)
     
 To work with solar energy it's often noted that solar energy is an intermittent energy source, and this is probably a very common issue for solar industry. And having worked with solar since the 1980's as we have at the Maston group, it has been "the holy grail" of solar to find a cost efficient solution to transform solar plants to base-load power. The high soft using battery energy storage is much improved today, but we can also note that the learning curve of battery systems costs has flattened out at current level.
 This became the main route for my work and I developed designs of hundreds of different parts, solutions and system process routes, thousands of design documents and reference files, and eventually realized a whole series of possibilities that was named B3C or "the balanced carbon cycle concept". We knew already from start that we should try to eventually make it optimized into a cost efficient solution. The topic became a project and continued for 5 years, but it was not suitable for a power utility to engage in development and manufacturing of such technology, and I decided to move to the Maston company instead, and pursue this initiative there instead. 
