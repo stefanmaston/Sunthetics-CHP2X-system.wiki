@@ -33,11 +33,17 @@ We had to develop new materials and solar cell receivers that could manage high 
 
 We achieved a large series of projects before in the first company Lartec, at Vattenfall, and later in the Maston group. The new panels all had efficiencies above the typical PV panels of today, and the most extreme designs reached up to 1500°C temperature at high efficiency, and the hybrid combined heat and power solar panels started to work well and was installed at industries, hotels, breweries, diaries and other commercial applications that have need for hot water, heating, boiling/destilation, drying etc. But the market for anything outside of pure electric power became a minority, and demand for thermal and hybrid solar decreased in the years 2010-2020. 
      
+![Bild 2025-08-20 kl  13 27](https://github.com/user-attachments/assets/9fbb7a37-ad9d-4949-975c-378e56020866)
+
 In 2005 we started to search and investigate all possible solutions to store large quantities of solar energy in chemical fuels, and made several pre-studies in the topic. Now after some years of only electric solar, and with the fact that approximately half of energy is used for heating, we can also notice that the solar thermal is still a better use of suns energy as it had always and probably will always have higher efficiency. When analyzing several different concepts of storing solar energy in chemical systems I realized that one very promising route is to use the high efficiency solar thermal panels to capture carbon dioxide from the air and make hydrogen, that can be converted in chemical reactors to hydrocarbons as methane, ethanol, methanol and in secondary steps to gasoline or diesel fuels. By this we have stored solar energy for long term and can use it in common engines or fuel cells.
 We knew by then that we had to develop all the system parts to be able to achieve the lowest possible CAPEX and OPEX costs, and that this should enable the world to enjoy dispatchable solar energy with 100% renewables, at 100% capacity factor etc. The solar efficiency was measured to be possible to keep around 65-85% in these novel advanced supercritical steam solar panels. For this purpose I designed a new radiant heat trapping solar concentrator that enable high efficinecy at high temperatures without the need to use vacuum tubes (low cost). 
- 
+
+<img width="450" height="197" alt="Sunthetics CSP colector" src="https://github.com/user-attachments/assets/96610522-d133-44ce-8dc7-e7a073c3d863" />
+
 And comparing these with many tradtional solar collectors show a remarkable improvement in the power to x system solution when producing solar fuels. We noticed very high performance differences that cannot be ignored in the system design. 
- 
+
+<img width="452" height="267" alt="verkningsrad" src="https://github.com/user-attachments/assets/4a3bcaa6-f8c4-4e9e-89fa-246e30643f61" />
+
 At the same time we were developing high temperature steam producing solar panels we were also designing a new generation of hybrid solar panels, as concentrating photovoltaic thermal collectors (CPVT) and this created the Solarus corporation that is a group of companies with international presence today. 
     
 To work with solar energy it's often noted that solar energy is an intermittent energy source, and this is probably a very common issue for solar industry. And having worked with solar since the 1980's as we have at the Maston group, it has been "the holy grail" of solar to find a cost efficient solution to transform solar plants to base-load power. The high soft using battery energy storage is much improved today, but we can also note that the learning curve of battery systems costs has flattened out at current level.
