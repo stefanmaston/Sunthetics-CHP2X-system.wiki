@@ -19,9 +19,9 @@ Content
 12.	Environmental impact and societal benefits
 
 
-## Sunthetics CHP2X system 
+# Sunthetics CHP2X system 
 
-#1. Background and purpose of Sunthetics CHP2X
+**1. Background and purpose of Sunthetics CHP2X**
 
 My name is Stefan Larsson-Mastonstråle, and I have worked with solar energy since the 1980's, and although solar was a very old thing also back then, the solar energy still had a very small market at the time, and there were very few companies working in solar. When I designed, developed and certified my first commercial solar panel, we had to invent new parts for the solar panels, systems and installations because the supply structure didn't even exist in the huge number of components and materials suppliers we have today. 
 After 3 years of development and sourcing of materials, setup of the manufacturing with welding machines and other machinery, we succeeded to certify the first "P-mark" certified solar panel in our country (we came from "nowhere" to the market and went ahead of the competition). That first solar panels with the system technology was manufactured, sold and installed during the years 1989-2006 (17 years), and some of those solar systems was still working after 35 years of operation. After a few years we optimized that solar collector to reach a record efficiency of nearly 84% in certification tests at accredited institutes. 
@@ -58,7 +58,7 @@ When we were running computer simulations with TRNSYS, ASPEN and other tools, we
  
 ![Aspen sim](https://github.com/user-attachments/assets/80af6750-d314-4002-8309-89ef491f2cfe)
 
-#2.	System Overview
+**2.	System Overview**
 The Sunthetics CHP2X system is designed in modules consisting of solar field with concentrating solar collectors, a thermal heat storage, a steam turbine or piston expander generator, and a CHP2X container that containes all the solar fuel parts as carbon capture unit, water system, electrolyser, methanol reactor, fuel refining system etc. This modular concept enable mass production of the advanced parts, that is pre-assembled at factory and instalet in the solar fields as already certified system. This system architecture reduces many of the CAPEX and OPEX related costs we usually see in power to x industry. 
 Also the total materials content is lower than usual when combining the new novel solar panel we designed with a traditional PV plant. We calculated that a average PV field has approx 55-65tons/Hectare of metals and glass etc. In the Sunthetics CHP2X plant we have 12-15tons/Hectare, and there is no electrical wiring in the solar collectors, only water/steam at very small amounts. The steam tubes are 15mm diameter and actually smaller diameter compared to the same power in electric wires from the steam power generator when operating with supercritical steam of 250bar and 550°C temperature, meaning the power density is higher compared to electric wiring systems. 
 
@@ -68,14 +68,14 @@ Sunthetics CHP2X system has a concentrating solar field of 4900m2/Hectare, that 
 
 The solar heat is stored up to 3-4 days from each sunny day, and when fully charged the storage can operate the solar fuel process for up to >10 days. This expands the number of annual hours to 5000-8000h/year, and the CHP2X containers can operate at continous power, meaning the system capacity factor becomes very high, more similar to conventional fossil fuel power plants. The CHP2X system thereby achieves a reduction in CAPEX utilizing smaller sized electrolysers and fuel reactors that operates all the time 24/7 instead of being sized for that daily peak hours only, and not being used the rest of time. 
 
-#3.	Solar fields with supercritical steam power generation
+**3.	Solar fields with supercritical steam power generation**
 
 In a 100% solar operated plant this is a essentlial parameter to consider, also from the perspective that if the Suntehtics CHP2X plants can operate ”off-grid” theres no need to construct a grid feed substation with transformers etc, and this removes a very large cost item from the CAPEX cost as well. And it opens up new possible sites to locate the plants around the planet. This solution enable us to utilize the Sunthetics CHP2X plant in the same way as we operate remote oil and gas fields, and we have now created the first solar equivalent to then oil and gas industry, a ”solar field” that produces energy commodities. 
 The solar field sizing is different form all PV systems in a substancial increase of specific power outpout per hectare of land achieved. 
 
 ![Bild 2025-08-20 kl  16 19](https://github.com/user-attachments/assets/9dc234a2-3881-471b-9eeb-d9cb8cf28e7b)
 
-#4.	Heat storage for supercritical steam power generation
+**4.	Heat storage for supercritical steam power generation**
 
 The heat storage module is manufactured with stacking of large ”bricks” that is made by casting of a specific mineral that can store heat at high temperatures and operated for thousands of cycles without degrading or >50 years of operation at very low costs. The heat is supplied by heat exchange of supercritical steam to hot nitrogen at atmospheric pressure gas, that heats the bricks up to ~600°C when charging to full state of charge, and during discharing the nitrogen gas makes supercritical steam at 250bar pressure again. This heat exchange is made through a novel patented heat exchanger system that was developed for the Sunthetics CHP2X system. 
 
@@ -87,7 +87,7 @@ The heat storage has very low heat losses although it is mostly manufactured of 
 
 This simple and durable solution has a very low CAPEX that can never be achieved with electrochemical battery systems (the whole heat storage system has lower cost than only the electronics and materials used in batteries). 
 
-#5.	Methanol production via SCWE and DAC
+**5.	Methanol production via SCWE and DAC**
 
 The solar fuel produced is the alcohol methanol as it has the lowest possible energy consumption and its easy to store at ambient temperatures and at atmospheric pressure in regular fuel tanks. It is is also a commodity in wide spread international trading with a multitude of off-takers using it. Methanol has a energy content of ~5kWh in HHV, meaning that i fits used in a high efficiency engine genset, steam turbine or fuel cell it has approximatetely half of the energy as gasoline or diesel but much higher energy content that hydrogen that must be comressed and stored at 300-700bar pressure.  
 
@@ -108,7 +108,7 @@ When we compare the system of CHP2X system and other options using PV panels and
 
 The Sunthetics system is a better option even if the compared PV panels was given for free to the project! It would not be profitable in the comparison anyway. Or that having that much larger land area used gives a CAPEX cost that is higher for the BOP (balance of plant) costs for all components and construction work at the site. The conclusion became that it’s always more relevant to use the Sunthetics solar field technology as being a industrial process technology proven since long before PV technology came to market, and it has so much higher performance in power to x systems, that its turned out to be impossible for us to replicate any resonable system production rates using PV.panels in the solar field. 
 
-#6.	Fuel Logistics & Storage
+**6.	Fuel Logistics & Storage**
 
 The fuel is stored in barrels or IBC tanks certified for the use, and transported by traditional routes and logistics to the user side that is the production of power, heat or cooling or as commodity supply to other industries. 
 
@@ -116,7 +116,7 @@ The fuel is stored in barrels or IBC tanks certified for the use, and transporte
 
 To use traditional low cost tanks and barrels for storage of solar energy is the lowest cost option, and its a circular logistics system already in use on the market of methanol. The solar fuel can be transported out to users wherever needed and each 1000L of tank has 5000kWh of energy inside, that is much more than hydrogen tanks or electric batteries, menaing its compact, and its safety is known etc. 
 
-#7.	The CHP generator and electricity/heat production
+**7.	The CHP generator and electricity/heat production**
 
 We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). For this purpose we developed a series of CHP gensets in three sizes (10-100-1000kW electric power output + up to 10-100-1000kW heat output), that covers a majority of the market all the way from a single family house to a sky scraper, and everything in betsween. The 1MW units could generate more power by connection of several units in parallell, at a cost below traditional gas- or steam turbines. 
  
@@ -132,7 +132,7 @@ And if we have PV panels on the roof of the building, we use only the fuel nesse
 
 The efficiency used in this way becomed ~90% of the solar fuel is utilized, and this has a huge impact on the planets total energy consumtion in general. 
 
-#8.	System control and the SEAS platform
+**8.	System control and the SEAS platform**
 
 The SEAS platform is a highly advanced control system with aggregator functions that we designed to be used for control, optimisation and trading of energy and commodities. This is being used in solar projects and district heating systems, and the first computer server mother board that we developed was the Melacs in 1999 that was used in the power industry hydro power stations as one example, and later in many other applications as wood pellet boilers, solar power systems, power gensets and others. 
 
@@ -140,12 +140,12 @@ The SEAS platform is a highly advanced control system with aggregator functions 
 
 The SEAS system is keeping the datastorage and make in situ simulations for control and predictive maintanance, and the embedded blockchain system för the stored energy metering etc. There is also a ongoing project developing a operator- and technical support Ai agent that supervices the system i daily operation at a level far higher than any ML models could achieve before. The training has this far been on the whole Sunthetics know-how library and software, and this is a very interesting way to operate advanced energy systems as the CHP2X with the solar field control and maintanance etc. 
 
-#9.	Module design and container integration
+**9.	Module design and container integration**
 The modular concept is used to accomodate small system modules inside each CHP2X container unit. Each sub-module contains the whole CHP2X system to make 1,75L/h of methanol, with carbon capture DAC units, power supply, stem supply etc. Each CHP2X container can be fitted with 10 sub-modules and produce up to 153 300L/year. 
  
 ![modular container](https://github.com/user-attachments/assets/07298335-681e-428e-8729-418fa90fb50e)
 
-#10.	Applications and business models
+**10.	Applications and business models**
 
 Sunthetics CHP2X is a new way to utilize solar energy, where solar energy is produced and stored on specific ”solar” sites, and the stored solar energy is then used at other sites at the user side. 
 
@@ -168,7 +168,7 @@ All commodities that may be produced and sold in the Sunthetics plants can gener
  
 ![Bild 2025-08-20 kl  16 34](https://github.com/user-attachments/assets/51e093fa-350e-41a9-8bd3-ab1c6224ffb5)
 
-#11.	Safety, maintenance and lifecycle costs
+**11.	Safety, maintenance and lifecycle costs**
 
 Sunthetics CHP2X Internal Gas Safety Assessment Report
 Introduction
@@ -192,7 +192,7 @@ Security classification
 Summary
 The internal gas volume of the Sunthetics stack during normal operation is not explosive. The system is designed for passive gas solution in supercritical water vapor and handles gas separation in a controlled manner in the expansion zones. The level of safety is very high with regard to franchise production and industrial mass production.
 
-#12.	Environmental impact and societal benefits
+**12.	Environmental impact and societal benefits**
 
 Environmental benefits
 
