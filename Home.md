@@ -227,7 +227,7 @@ The technology represents an example of solution-driven innovation in solar ener
 
 Conclusion: Towards a sustainable and solution-oriented future
 
-Suntehtic's CHP2X combines advanced solar energy technology with full CCU functionality, potentially providing a drastic reduction in greenhouse gas emissions, increased energy security, and new opportunities for industrial development. The technology is in line with future energy landscapes where artificial photosynthesis and solar-to-fuel systems can become central components in the transition to a fossil-free economy, as well as supporting a ever increasing number of computer stations. 
+Sunthetics CHP2X combines advanced solar energy technology with full CCU functionality, potentially providing a drastic reduction in greenhouse gas emissions, increased energy security, and new opportunities for industrial development. The technology is in line with future energy landscapes where artificial photosynthesis and solar-to-fuel systems can become central components in the transition to a fossil-free economy, as well as supporting a ever increasing number of computer stations. 
 
 ![global grid](https://github.com/user-attachments/assets/983063a4-47ed-4f7f-b55a-6b9ec0efa239)
 
