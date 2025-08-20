@@ -6,7 +6,7 @@ www.sunthetics.se
  
 Content
 1.	Background and purpose of Sunthetics CHP2X power plant design
-2.	System Overview
+2.	System overview of the plant design
 3.	Solar fields with supercritical steam power generation
 4.	Heat storage for supercritical steam power generation
 5.	Methanol production via SCWE and DAC
@@ -58,7 +58,7 @@ When we were running computer simulations with TRNSYS, ASPEN and other tools, we
  
 ![Aspen sim](https://github.com/user-attachments/assets/80af6750-d314-4002-8309-89ef491f2cfe)
 
-**2.	System Overview**
+**2.	System overview of the plant design**
 The Sunthetics CHP2X system is designed in modules consisting of solar field with concentrating solar collectors, a thermal heat storage, a steam turbine or piston expander generator, and a CHP2X container that containes all the solar fuel parts as carbon capture unit, water system, electrolyser, methanol reactor, fuel refining system etc. This modular concept enable mass production of the advanced parts, that is pre-assembled at factory and instalet in the solar fields as already certified system. This system architecture reduces many of the CAPEX and OPEX related costs we usually see in power to x industry. 
 Also the total materials content is lower than usual when combining the new novel solar panel we designed with a traditional PV plant. We calculated that a average PV field has approx 55-65tons/Hectare of metals and glass etc. In the Sunthetics CHP2X plant we have 12-15tons/Hectare, and there is no electrical wiring in the solar collectors, only water/steam at very small amounts. The steam tubes are 15mm diameter and actually smaller diameter compared to the same power in electric wires from the steam power generator when operating with supercritical steam of 250bar and 550°C temperature, meaning the power density is higher compared to electric wiring systems. 
 
@@ -219,7 +219,7 @@ The technology represents an example of solution-driven innovation in solar ener
 
 Conclusion: Towards a sustainable and solution-oriented future
 
-Suntehtic's CHP2X combines advanced solar energy technology with full CCU functionality, potentially providing a drastic reduction in greenhouse gas emissions, increased energy security, and new opportunities for industrial development. The technology is in line with future energy landscapes where artificial photosynthesis and solar-to-fuel systems can become central components in the transition to a fossil-free economy, as well as supporting a ever increasing numer of computer stations. 
+Suntehtic's CHP2X combines advanced solar energy technology with full CCU functionality, potentially providing a drastic reduction in greenhouse gas emissions, increased energy security, and new opportunities for industrial development. The technology is in line with future energy landscapes where artificial photosynthesis and solar-to-fuel systems can become central components in the transition to a fossil-free economy, as well as supporting a ever increasing number of computer stations. 
 
 ![global grid](https://github.com/user-attachments/assets/983063a4-47ed-4f7f-b55a-6b9ec0efa239)
 
