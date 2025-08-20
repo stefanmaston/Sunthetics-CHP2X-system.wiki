@@ -99,10 +99,12 @@ We have selected a series of system sections that are tested and proven from ear
 
 ![Bild 2025-08-20 kl  16 25](https://github.com/user-attachments/assets/687d8b9a-7141-4e7e-ba3c-e398423291e8)
 
-The supercritical steam operated electrolyser has very high efficiency consuming on ~34kWh/kg hydrogen. The carbon capture unit has low heat consumption and long service life. The methanol reactor unit is designed to be possible to use in modular systems of sized not used in ”refineries” elsewhere, but this allo wus to scale by massproduction, and using standardized parts and certified units etc. 
+The supercritical steam operated electrolyser has very high efficiency consuming on 34kWh/kg hydrogen. The carbon capture unit has low heat consumption and long service life. The methanol reactor unit is designed to be possible to use in modular systems of sized not used in ”refineries” elsewhere, but this allow us to scale by mass production, and using standardized parts and certified units etc. 
+
 The main reaction catalyzed in the reactor:
 CO₂ (g) + 3H₂ (g) ⇌ CH₃OH (l) + H₂O (g)
 The reaction is slightly exothermic (~ -49.5 kJ/mol) and takes place in the presence of Cu/ZnO/Al₂O₃-Based Catalyst at ~60 bar and 230–270 °C. 
+
 When we compare the system of CHP2X system and other options using PV panels and AEM, PEM, SOEC electrolsysis combined with Fisher-Tropsch reactors, the total solar field efficiency is different. In the actual solar field total system efficiency becomes a 1:10 difference, and this creates some conclusions. 
 
 <img width="800" height="482" alt="costs comp" src="https://github.com/user-attachments/assets/e534e046-fbac-46b6-93ae-56a930b8a469" />
