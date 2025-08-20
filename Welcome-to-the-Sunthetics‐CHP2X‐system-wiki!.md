@@ -117,15 +117,15 @@ The fuel is stored in barrels or IBC tanks certified for the use, and transporte
 
 ![Bild 2025-08-20 kl  13 54](https://github.com/user-attachments/assets/42124d4a-7b8d-4d17-8b44-f13fc957156d)
 
-To use traditional low cost tanks and barrels for storage of solar energy is the lowest cost option, and its a circular logistics system already in use on the market of methanol. The solar fuel can be transported out to users wherever needed and each 1000L of tank has 5000kWh of energy inside, that is much more than hydrogen tanks or electric batteries, menaing its compact, and its safety is known etc. 
+To use traditional low cost tanks and barrels for storage of solar energy as methanol is the lowest cost option. It's a circular logistics system already in use on the market of methanol. The solar fuel can be transported out to users wherever needed and each 1000L of tank has 5000kWh of energy inside. This is much more energy capacity than hydrogen tank's or electric batteries, meaning it's compact, low weight, and its safety handling is known etc. 
 
 **7.	The CHP generator and electricity/heat production**
 
-We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). A series of R&D-projects have been conducted through the years on different types of engine, turbine and fuel cell based genset technology, and several of them where designed, patented, manufactured and tested at our company. One of the larger Pilot systems is located at Maston Renewable Energy Lab's (MREL) in a generator test room at a 19MW boiler station, see the images below. That is a 1,2L 5-cylinder axial steam expander with synchronic generator and power inverter system 800V DC to 400V AC. That steam expander is designed to operate at 250bar inlet pressure, and up to 1000kW/L, or in this sizing up to 1,2MW/unit. Specific power cost for this steam expander system used in the Sunthetics CHP2X solar field, is below typical PV €/W cost. The solar field efficiency is high with this solution, and the system operates day and nighttime 24/7 with the heat storage. 
+We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). A series of R&D-projects have been conducted through the years on different types of engine, turbine and fuel cell based genset technology, and several of them where designed, patented, manufactured and tested at our company. One of the larger Pilot genset systems is located at Maston Renewable Energy Lab's (MREL) in a generator test room at a 19MW boiler station for 3 years now, see the images below. That is a 1,2L 5-cylinder axial steam expander with synchronic generator and power inverter system 800V DC to 400V AC. That steam expander is designed to operate at 250bar inlet pressure, and up to 1000kW/L, or in this sizing up to 1,2MW/unit. Specific power cost for this steam expander system used in the Sunthetics CHP2X solar field, is below typical PV €/W cost. The solar field efficiency is high with this solution, and the system operates day and nighttime 24/7 with the heat storage. 
 
 ![Bild 2025-08-20 kl  16 00](https://github.com/user-attachments/assets/fa4f39c3-6c7a-41d3-b6e7-ef9523b11318)
 
-For this purpose we developed a series of CHP gensets in three sizes (10-100-1000kW electric power output + up to 10-100-1000kW heat output), that covers a majority of the market all the way from a single family house to a sky scraper, and everything in betsween. The 1MW units could generate more power by connection of several units in parallell, at a cost below traditional gas- or steam turbines. 
+For this purpose we developed a series of CHP gensets in three sizes (10-100-1000kW electric power output + up to 10-100-1000kW heat output), that covers a majority of the market all the way from a single family house to a sky scraper, and everything in between. The 1MW units could generate more power by connection of several units in parallell, at a cost below traditional gas- or steam turbines. 
  
 ![Bild 2025-08-20 kl  16 29](https://github.com/user-attachments/assets/f6817974-73e9-49de-a970-1d7d5f3e28da)
 
@@ -137,7 +137,7 @@ And if we have PV panels on the roof of the building, we use only the fuel nesse
 
 <img width="1263" height="540" alt="solcellsproduktion" src="https://github.com/user-attachments/assets/080a4b08-3155-496a-8bad-f1ebbf308b90" />
 
-The efficiency used in this way becomed ~90% of the solar fuel is utilized, and this has a huge impact on the planets total energy consumtion in general. 
+The efficiency used in this way becomes ~90% of the solar fuel is utilized, and this has a huge impact on the planets total energy consumption in general. 
 
 **8.	System control and the SEAS platform**
 
@@ -145,7 +145,7 @@ The SEAS platform is a highly advanced control system with aggregator functions 
 
 ![montserrat small github](https://github.com/user-attachments/assets/9d33d1ce-ace4-44ba-a3c5-e57c96b9c2ef)
 
-The SEAS system is keeping the datastorage and make in situ simulations for control and predictive maintanance, and the embedded blockchain system för the stored energy metering etc. There is also a ongoing project developing a operator- and technical support Ai agent that supervices the system i daily operation at a level far higher than any ML models could achieve before. The training has this far been on the whole Sunthetics know-how library and software, and this is a very interesting way to operate advanced energy systems as the CHP2X with the solar field control and maintanance etc. 
+The SEAS system is keeping the data storage intact all the time, and run in situ simulations for control and predictive maintenance, and the embedded blockchain system för the stored energy metering etc. There is also an ongoing project developing an operator- and technical support Ai agent that supervises the system i daily operation at a level far higher than any ML models could achieve before. The training has this far been on the whole Sunthetics know-how library and software, and this is a very interesting way to operate advanced energy systems as the CHP2X with the solar field control and maintenance etc. 
 
 **9.	Module design and container integration**
 The modular concept is used to accomodate small system modules inside each CHP2X container unit. Each sub-module contains the whole CHP2X system to make 1,75L/h of methanol, with carbon capture DAC units, power supply, stem supply etc. Each CHP2X container can be fitted with 10 sub-modules and produce up to 153 300L/year. 
@@ -159,19 +159,22 @@ Sunthetics CHP2X is a new way to utilize solar energy, where solar energy is pro
 ![Bild 2025-08-20 kl  16 31](https://github.com/user-attachments/assets/821ef340-0d81-4daa-be04-b25e9bccb3f7)
 
 If we look at the world solar map showing annual sunhours of DNI (direct normal irradiation), its evident that we produce solar energy in two ways. 
+
 1.	Solar only at DNI >2000h/year
+
 2.	Solar & Wind at DNI <2000h/year
-By adding power generators inlcuding CHP gensets, we can transport the renewable solar energy via the fuel tanks instead of through the power grid, to user locations, and generate and inject the power there at the low voltage side. 
+
+By adding power generators inlcuding CHP gensets, we can transport the renewable solar energy via fuel tanks instead of through the power grid, to any user locations, and we generate and inject the power at user side (at the low voltage side of the power grid). 
 
 ![DNI map](https://github.com/user-attachments/assets/e0fde85f-0883-4110-a73f-7d234d017745)
 
-This removes the need for transformers and substations high costs, and can be installed directly without any waiting time as the low voltage installations can be made as a installation of a boiler or heat pump. 
+This removes the need for high voltage transformers and substations that have high costs, and Sunthetics CHP2X plants can be installed directly without any waiting for equipment delivery and permit processing time, as the low voltage installation of a CHP genset can be made directly similar to a installation of a boiler or heat pump. 
 This solution of operating a solar field that produce commodities is very different to producing electric power only, and at the site with all costs combined with relatively low return on investment, atleats in comparison with Sunthetics CHP2X producing several tradable commodities as solar fuel (methanol) + water + oxygen + carbon credits + food produce. 
-We also developed a Suntehtics CHP2X simulation App that can be used to simulate different options of production, locations, sizing, and financial models. This can be downloaded at Github and soon at App-stores. 
+We also developed a Sunthetics CHP2X simulation App that can be used to simulate different options of production, locations, sizing, and financial models. This can be downloaded at Github and soon at App-stores. 
 
 ![Bild 2025-08-20 kl  14 02](https://github.com/user-attachments/assets/dc306941-8461-4708-a318-2b55fbc040a2)
 
-All commodities that may be produced and sold in the Sunthetics plants can generate much higher revenues than typical PV plants, and the added bonus is that the Agrisolar activities is a great help for the planet as we also produce water and food on the solar fields. And todays emerging new technology of robitisation of agriculture and bio-tech in fertilizers and other means for avoiding the use of pesticides, we can improve the whole value chain of energy, water and food. 
+All commodities that may be produced and sold in the Sunthetics plants can generate much higher revenues than typical PV plants, and the added bonus is that the Agrisolar activities is a great help for the planet as we also produce water and food on the solar fields. Sunthetics use 50% ground coverage and the openings between the solar panels can be coverers with a wavelength shifting cover that enhances the solar PAR light (photosynthetic active radiation) to the plants below, thus increasing growth. And todays emerging new technology of robotization of agriculture and bio-tech in fertilizers and other means for avoiding the use of pesticides, we can improve the whole value chain of energy, water and food. 
  
 ![Bild 2025-08-20 kl  16 34](https://github.com/user-attachments/assets/51e093fa-350e-41a9-8bd3-ab1c6224ffb5)
 
@@ -208,6 +211,8 @@ Suntehtic's CHP2X is a new solar energy technology that enables 100% CCU (carbon
 
 (b) High energy efficiency and synergies with artificial photosynthesis
 Technologies that combine photosynthetic principles with advanced materials and catalysts show promising energy efficiency, where solar-to-fuel conversion can reach significantly higher efficiency than natural photosynthesis. This suggests that Suntehtic's CHP2X, with its design for the full CCU, could potentially be much more energy efficient than traditional systems.
+
+c) Methanol is biodegradable, and easily dilute in water in short time, and evaporates in <24 hours. It is known that plants and animals are better adapted to consumption of small amounts of methanol compared to humans. More details regarding methanol and the environment can be read at the Methanol institute. There are many benefits to use solar methanol produced from air and water compared to all fossil fuels, as solar methanol by the Sunthetics process is completely void of heavy metals, minerals, chemicals etc, and act more as a "filter" mechanism for the environment, cleaning air and water in the ecosphere. 
 
 Societal benefits
 
