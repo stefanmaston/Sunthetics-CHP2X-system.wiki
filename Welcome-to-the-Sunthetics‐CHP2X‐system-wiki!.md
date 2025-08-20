@@ -128,7 +128,7 @@ The annual energy consumption in most areas of the planet is using around half (
 
 And if we have PV panels on the roof of the building, we use only the fuel nessesary to cover the cloudy days, and winter days, to make electric vehicle charging or operate the computer servers and other industrial power etc. 
 
-<img width="1263" height="633" alt="solcellsproduktion" src="https://github.com/user-attachments/assets/080a4b08-3155-496a-8bad-f1ebbf308b90" />
+<img width="1263" height="540" alt="solcellsproduktion" src="https://github.com/user-attachments/assets/080a4b08-3155-496a-8bad-f1ebbf308b90" />
 
 The efficiency used in this way becomed ~90% of the solar fuel is utilized, and this has a huge impact on the planets total energy consumtion in general. 
 
