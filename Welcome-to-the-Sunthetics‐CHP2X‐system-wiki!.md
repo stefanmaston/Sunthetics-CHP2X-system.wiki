@@ -210,7 +210,7 @@ a) Increased energy security and reduced climate impact
 By producing fuel from the sun and CO₂, the technology helps reduce our dependence on imported fossil fuels, strengthening energy security and reducing vulnerability to price and supply fluctuations. At the same time, it contributes to meeting climate goals by replacing fossil energy sources with climate-neutral alternatives.
 
 (b) Industrial and economic development
-Suntehtic's CHP2X is in the development phase and, when scaled, could create new industrial ecosystems—similar to how Synhelion and the SuntoLiquid project are developing solar-based fuel technologies for industrial production. This opens up opportunities for new manufacturing and export sectors as well as skills development in green technologies.
+Suntehtic's CHP2X is in the development phase and, when scaled, could create new industrial ecosystems—similar to how other energy projects are developing solar-based fuel technologies for industrial production. This opens up opportunities for new manufacturing and export sectors as well as skills development in green technologies.
 
 c) Innovation drive and green research leadership
 The technology represents an example of solution-driven innovation in solar energy and CO₂ use. It demonstrates that industrial and climate potential can be reconciled by applying advanced technologies with a clear focus on sustainability and practical implementation.
