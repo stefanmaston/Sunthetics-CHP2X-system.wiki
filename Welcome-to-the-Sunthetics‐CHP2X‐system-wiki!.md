@@ -21,7 +21,7 @@ Content
 
 # Sunthetics CHP2X system 
 
-**1. Background and purpose of Sunthetics CHP2X**
+**1. Background and purpose of Sunthetics CHP2X power plant design**
 
 My name is Stefan Larsson-Mastonstråle, and I have worked with solar energy since the 1980's, and although solar was a very old thing also back then, the solar energy still had a very small market at the time, and there were very few companies working in solar. When I designed, developed and certified my first commercial solar panel, we had to invent new parts for the solar panels, systems and installations because the supply structure didn't even exist in the huge number of components and materials suppliers we have today. 
 After 3 years of development and sourcing of materials, setup of the manufacturing with welding machines and other machinery, we succeeded to certify the first "P-mark" certified solar panel in our country (we came from "nowhere" to the market and went ahead of the competition). That first solar panels with the system technology was manufactured, sold and installed during the years 1989-2006 (17 years), and some of those solar systems was still working after 35 years of operation. After a few years we optimized that solar collector to reach a record efficiency of nearly 84% in certification tests at accredited institutes. 
