@@ -1,1 +1,0 @@
-Sunthetics part of the Maston group www.maston.se
