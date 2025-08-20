@@ -5,7 +5,7 @@ Sunthetics CHP2X system general description
 www.sunthetics.se
  
 Content
-1.	Background and purpose of Sunthetics CHP2X
+1.	Background and purpose of Sunthetics CHP2X power plant design
 2.	System Overview
 3.	Solar fields with supercritical steam power generation
 4.	Heat storage for supercritical steam power generation
