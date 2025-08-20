@@ -121,7 +121,7 @@ To use traditional low cost tanks and barrels for storage of solar energy is the
 
 **7.	The CHP generator and electricity/heat production**
 
-We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). A series of design projects was conducted om different types of engine, turbine and fuel cell based genset technology, and a few of them where designed, patented, manufactured and tested at our company. One of the larger systems in a test room at a 19MW boiler station is below. 
+We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). A series of R&D-projects have been conducted through the years on different types of engine, turbine and fuel cell based genset technology, and several of them where designed, patented, manufactured and tested at our company. One of the larger Pilot systems is located at Maston renewable Energy Lab's in a generator test room at a 19MW boiler station, see the images below. That is a 1,2L 5-cylinder axial steam expander with synchronic generator and power inverter system 800V DC to 400V AC. That steam expander is designed to operate at 250bar inlet pressure, and up to 1000kW/L or in this sizing up to 1,2MW/unit.  
 
 ![Bild 2025-08-20 kl  16 00](https://github.com/user-attachments/assets/fa4f39c3-6c7a-41d3-b6e7-ef9523b11318)
 
