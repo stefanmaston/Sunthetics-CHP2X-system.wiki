@@ -231,3 +231,4 @@ Sunthetics CHP2X combines advanced solar energy technology with full CCU functio
 
 ![global grid](https://github.com/user-attachments/assets/983063a4-47ed-4f7f-b55a-6b9ec0efa239)
 
+Stefan Larsson-Mastonstråle https://www.linkedin.com/in/stefanmaston/
