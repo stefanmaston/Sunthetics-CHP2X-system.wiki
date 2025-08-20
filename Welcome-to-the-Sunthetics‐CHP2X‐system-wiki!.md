@@ -17,13 +17,20 @@ Content
 10.	Applications and business models
 11.	Safety, maintenance and lifecycle costs
 12.	Environmental impact and societal benefits
-Sunthetics CHP2X system 
+
+
+## Sunthetics CHP2X system 
+
 1. Background and purpose of Sunthetics CHP2X
+
 My name is Stefan Larsson-Mastonstråle, and I have worked with solar energy since the 1980's, and although solar was a very old thing also back then, the solar energy still had a very small market at the time, and there were very few companies working in solar. When I designed, developed and certified my first commercial solar panel, we had to invent new parts for the solar panels, systems and installations because the supply structure didn't even exist in the huge number of components and materials suppliers we have today. 
 After 3 years of development and sourcing of materials, setup of the manufacturing with welding machines and other machinery, we succeeded to certify the first "P-mark" certified solar panel in our country (we came from "nowhere" to the market and went ahead of the competition). That first solar panels with the system technology was manufactured, sold and installed during the years 1989-2006 (17 years), and some of those solar systems was still working after 35 years of operation. After a few years we optimized that solar collector to reach a record efficiency of nearly 84% in certification tests at accredited institutes. 
   
+  
+
 During the 1990's I was making construction projects building solar power plants for private customers, public municipality plants, and power companies solar plants, both small and large systems, and was "head hunted" into the Vattenfall corporation when they noticed my work. Vattenfall is a Swedish state owned public power utility group with operations in Sweden and other European countries. I worked as senior research engineer the first years, with many other solar projects and manufacturers, and became project manager and designed several new solar panels for hot water, steam, electric power and hybrid panels for combined heat and power.
 We had to develop new materials and solar cell receivers that could manage high temperatures, and >1 sun of light intensity (>1kW/m2), with no aging or degradation. None of today's PV panels would manage such extreme conditions that we succeeded to make and certify at the time.
+
 We achieved a large series of projects before in the first company Lartec, at Vattenfall, and later in the Maston group. The new panels all had efficiencies above the typical PV panels of today, and the most extreme designs reached up to 1500°C temperature at high efficiency, and the hybrid combined heat and power solar panels started to work well and was installed at industries, hotels, breweries, diaries and other commercial applications that have need for hot water, heating, boiling/destilation, drying etc. But the market for anything outside of pure electric power became a minority, and demand for thermal and hybrid solar decreased in the years 2010-2020. 
      
 In 2005 we started to search and investigate all possible solutions to store large quantities of solar energy in chemical fuels, and made several pre-studies in the topic. Now after some years of only electric solar, and with the fact that approximately half of energy is used for heating, we can also notice that the solar thermal is still a better use of suns energy as it had always and probably will always have higher efficiency. When analyzing several different concepts of storing solar energy in chemical systems I realized that one very promising route is to use the high efficiency solar thermal panels to capture carbon dioxide from the air and make hydrogen, that can be converted in chemical reactors to hydrocarbons as methane, ethanol, methanol and in secondary steps to gasoline or diesel fuels. By this we have stored solar energy for long term and can use it in common engines or fuel cells.
