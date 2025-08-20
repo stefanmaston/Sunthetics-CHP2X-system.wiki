@@ -94,7 +94,7 @@ The solar fuel produced is the alcohol methanol as it has the lowest possible en
 
 ![Bild 2025-08-20 kl  16 22](https://github.com/user-attachments/assets/06a31b6e-c492-42fd-8f34-0d16224b9395)
 
-The metahnol is produced by caturing carbon dioxide and water out from the surrounding air  in direct air capture units operated by steam heat, and generating hydrogen from the supercritical steam in electrolysers of SOEC type, and are asisted by the steam heat itself, and combining hydrogen with carbon dioxide in a methanol reactor that makes methanol+water, and the water is distilled out from the fuel afterwards, and resused in the process. 
+The methanol is produced by caturing carbon dioxide and water out from the surrounding air  in direct air capture units operated by steam heat, and generating hydrogen from the supercritical steam in electrolysers of SOEC type, and are asisted by the steam heat itself, and combining hydrogen with carbon dioxide in a methanol reactor that makes methanol+water, and the water is distilled out from the fuel afterwards, and resused in the process. 
 We have selected a series of system sections that are tested and proven from earlier projects for the Sunthetics system, and combined these with the Sunthetics patented parts and subsystems. 
 
 ![Bild 2025-08-20 kl  16 25](https://github.com/user-attachments/assets/687d8b9a-7141-4e7e-ba3c-e398423291e8)
