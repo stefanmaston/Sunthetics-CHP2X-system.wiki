@@ -40,11 +40,11 @@ We knew by then that we had to develop all the system parts to be able to achiev
 
 ![Bild 2025-08-20 kl  15 58](https://github.com/user-attachments/assets/d80b5801-7943-4123-b148-0ce6bf8b3e94)
 
-And comparing these with many tradtional solar collectors show a remarkable improvement in the power to x system solution when producing solar fuels. We noticed very high performance differences that cannot be ignored in the system design. 
+And comparing these with many tradtional solar collectors show a remarkable improvement in the power to x system solution when producing solar fuels. We noticed very high performance differences that cannot be ignored in the system design. See the example below based on a combination of simulations and experimental tests and certification institute tests (at RISE, TUF, SPF, DNV etc). 
 
 ![Bild 2025-08-20 kl  16 04](https://github.com/user-attachments/assets/c2c5bbcf-236a-4767-a350-f2c355d7f4b0)
 
-At the same time we were developing high temperature steam producing solar panels we were also designing a new generation of hybrid solar panels, as concentrating photovoltaic thermal collectors (CPVT) and this created the Solarus corporation that is a group of companies with international presence today. 
+At the same time we were developing high temperature steam producing solar panels we were also designing a new generation of hybrid solar panels, as concentrating photovoltaic thermal collectors (CPVT) and this created the Solarus corporation that is a group of companies with international presence today. I designed the first 12 generations of this CPVT products and developed the manufacturinhg process and materials etc, and we made certification tests in Sweden, USA and in Greece at TUF Rheinland certification labs. Today the next generation is under way as well, using an improved reflector geometry adapted for a wider range of for latitudes. 
 
 ![Bild 2025-08-20 kl  13 29](https://github.com/user-attachments/assets/7105c22a-37a1-4bad-be20-023fbd87b822)
     
@@ -62,7 +62,7 @@ When we were running computer simulations with TRNSYS, ASPEN and other tools, we
 The Sunthetics CHP2X system is designed in modules consisting of solar field with concentrating solar collectors, a thermal heat storage, a steam turbine or piston expander generator, and a CHP2X container that containes all the solar fuel parts as carbon capture unit, water system, electrolyser, methanol reactor, fuel refining system etc. This modular concept enable mass production of the advanced parts, that is pre-assembled at factory and instalet in the solar fields as already certified system. This system architecture reduces many of the CAPEX and OPEX related costs we usually see in power to x industry. 
 Also the total materials content is lower than usual when combining the new novel solar panel we designed with a traditional PV plant. We calculated that a average PV field has approx 55-65tons/Hectare of metals and glass etc. In the Sunthetics CHP2X plant we have 12-15tons/Hectare, and there is no electrical wiring in the solar collectors, only water/steam at very small amounts. The steam tubes are 15mm diameter and actually smaller diameter compared to the same power in electric wires from the steam power generator when operating with supercritical steam of 250bar and 550°C temperature, meaning the power density is higher compared to electric wiring systems. 
 
-<img width="454" height="220" alt="chp2x system flow" src="https://github.com/user-attachments/assets/4033ce36-09c7-41a0-8088-078896f6a9f8" />
+![Bild 2025-08-20 kl  16 18](https://github.com/user-attachments/assets/3a8c190c-f4f8-4de1-a576-60d1a6b4af06)
 
 Sunthetics CHP2X system has a concentrating solar field of 4900m2/Hectare, that produces 3,5MW/Ha of total power. The system has a steam turbine feed pump that pressurize water to 250bar, that is circulated through 100m long reciever tubes of stainless steel, where the concentrated sunlight is heating the steam from 50-550°C temperature and 250bar pressure, and the water is heated to steam that becomes supercritical when coming back to the thermal heat storage unit. 
 
@@ -73,17 +73,17 @@ The solar heat is stored up to 3-4 days from each sunny day, and when fully char
 In a 100% solar operated plant this is a essentlial parameter to consider, also from the perspective that if the Suntehtics CHP2X plants can operate ”off-grid” theres no need to construct a grid feed substation with transformers etc, and this removes a very large cost item from the CAPEX cost as well. And it opens up new possible sites to locate the plants around the planet. This solution enable us to utilize the Sunthetics CHP2X plant in the same way as we operate remote oil and gas fields, and we have now created the first solar equivalent to then oil and gas industry, a ”solar field” that produces energy commodities. 
 The solar field sizing is different form all PV systems in a substancial increase of specific power outpout per hectare of land achieved. 
 
-<img width="454" height="223" alt="solar land area" src="https://github.com/user-attachments/assets/a950e922-f88f-4614-bf95-53cc1f762c86" />
+![Bild 2025-08-20 kl  16 19](https://github.com/user-attachments/assets/9dc234a2-3881-471b-9eeb-d9cb8cf28e7b)
 
 #4.	Heat storage for supercritical steam power generation
 
 The heat storage module is manufactured with stacking of large ”bricks” that is made by casting of a specific mineral that can store heat at high temperatures and operated for thousands of cycles without degrading or >50 years of operation at very low costs. The heat is supplied by heat exchange of supercritical steam to hot nitrogen at atmospheric pressure gas, that heats the bricks up to ~600°C when charging to full state of charge, and during discharing the nitrogen gas makes supercritical steam at 250bar pressure again. This heat exchange is made through a novel patented heat exchanger system that was developed for the Sunthetics CHP2X system. 
 
-<img width="454" height="209" alt="heat storage system" src="https://github.com/user-attachments/assets/33820b4c-2797-4a8f-a828-6244d1b95629" />
+![Bild 2025-08-20 kl  16 20](https://github.com/user-attachments/assets/52317410-40bd-4a85-9fed-e448ac69fbd1)
 
 The heat storage has very low heat losses although it is mostly manufactured of ”stone”-like materials, and the insulation is made out of a radiant heat barrier made out of mineral materials (photonic crystals) and of mineral whool fiber sheets.  The heat loss curve from simulations indicates that could potentially be used in seasonal heat storage systems as well. 
  
-<img width="1263" height="750" alt="heat storage graf" src="https://github.com/user-attachments/assets/3b66d13b-dded-4ff9-98a7-facadc1fd305" />
+![Bild 2025-08-20 kl  16 21](https://github.com/user-attachments/assets/a749cebc-5d31-4f0a-8428-3e6408877fd3)
 
 This simple and durable solution has a very low CAPEX that can never be achieved with electrochemical battery systems (the whole heat storage system has lower cost than only the electronics and materials used in batteries). 
 
@@ -91,12 +91,12 @@ This simple and durable solution has a very low CAPEX that can never be achieved
 
 The solar fuel produced is the alcohol methanol as it has the lowest possible energy consumption and its easy to store at ambient temperatures and at atmospheric pressure in regular fuel tanks. It is is also a commodity in wide spread international trading with a multitude of off-takers using it. Methanol has a energy content of ~5kWh in HHV, meaning that i fits used in a high efficiency engine genset, steam turbine or fuel cell it has approximatetely half of the energy as gasoline or diesel but much higher energy content that hydrogen that must be comressed and stored at 300-700bar pressure.  
 
-<img width="454" height="213" alt="system flow" src="https://github.com/user-attachments/assets/bba0441d-6f45-4b17-919d-9d2de5268c96" />
+![Bild 2025-08-20 kl  16 22](https://github.com/user-attachments/assets/06a31b6e-c492-42fd-8f34-0d16224b9395)
 
 The metahnol is produced by caturing carbon dioxide and water out from the surrounding air  in direct air capture units operated by steam heat, and generating hydrogen from the supercritical steam in electrolysers of SOEC type, and are asisted by the steam heat itself, and combining hydrogen with carbon dioxide in a methanol reactor that makes methanol+water, and the water is distilled out from the fuel afterwards, and resused in the process. 
 We have selected a series of system sections that are tested and proven from earlier projects for the Sunthetics system, and combined these with the Sunthetics patented parts and subsystems. 
 
-<img width="454" height="142" alt="technology inside" src="https://github.com/user-attachments/assets/e65feb01-01c3-4576-8981-e6d4ed92b96c" />
+![Bild 2025-08-20 kl  16 25](https://github.com/user-attachments/assets/687d8b9a-7141-4e7e-ba3c-e398423291e8)
 
 The supercritical steam operated electrolyser has very high efficiency consuming on ~34kWh/kg hydrogen. The carbon capture unit has low heat consumption and long service life. The methanol reactor unit is designed to be possible to use in modular systems of sized not used in ”refineries” elsewhere, but this allo wus to scale by massproduction, and using standardized parts and certified units etc. 
 The main reaction catalyzed in the reactor:
@@ -104,7 +104,7 @@ CO₂ (g) + 3H₂ (g) ⇌ CH₃OH (l) + H₂O (g)
 The reaction is slightly exothermic (~ -49.5 kJ/mol) and takes place in the presence of Cu/ZnO/Al₂O₃-Based Catalyst at ~60 bar and 230–270 °C. 
 When we compare the system of CHP2X system and other options using PV panels and AEM, PEM, SOEC electrolsysis combined with Fisher-Tropsch reactors, the total solar field efficiency is different. In the actual solar field total system efficiency becomes a 1:10 difference, and this creates some conclusions. 
 
-<img width="1100" height="663" alt="costs comp" src="https://github.com/user-attachments/assets/6ac29b9a-57a4-4ec8-8362-9c9e8db28c30" />
+<img width="800" height="482" alt="costs comp" src="https://github.com/user-attachments/assets/e534e046-fbac-46b6-93ae-56a930b8a469" />
 
 The Sunthetics system is a better option even if the compared PV panels was given for free to the project! It would not be profitable in the comparison anyway. Or that having that much larger land area used gives a CAPEX cost that is higher for the BOP (balance of plant) costs for all components and construction work at the site. The conclusion became that it’s always more relevant to use the Sunthetics solar field technology as being a industrial process technology proven since long before PV technology came to market, and it has so much higher performance in power to x systems, that its turned out to be impossible for us to replicate any resonable system production rates using PV.panels in the solar field. 
 
@@ -120,7 +120,7 @@ To use traditional low cost tanks and barrels for storage of solar energy is the
 
 We use the solar fuel in dedicate combined power and heat (CHP) gensets and fuel cells to produce electric power and heat (and cooling via adsorbtion heat pumps etc). For this purpose we developed a series of CHP gensets in three sizes (10-100-1000kW electric power output + up to 10-100-1000kW heat output), that covers a majority of the market all the way from a single family house to a sky scraper, and everything in betsween. The 1MW units could generate more power by connection of several units in parallell, at a cost below traditional gas- or steam turbines. 
  
-<img width="303" height="140" alt="gensets small github" src="https://github.com/user-attachments/assets/048774b4-6b7d-4a38-a6f9-ba101425b024" />
+![Bild 2025-08-20 kl  16 29](https://github.com/user-attachments/assets/f6817974-73e9-49de-a970-1d7d5f3e28da)
 
 The annual energy consumption in most areas of the planet is using around half (50%) of all energy for heating purposes, and we ususally dont consider this fact. 
  
@@ -149,7 +149,7 @@ The modular concept is used to accomodate small system modules inside each CHP2X
 
 Sunthetics CHP2X is a new way to utilize solar energy, where solar energy is produced and stored on specific ”solar” sites, and the stored solar energy is then used at other sites at the user side. 
 
-<img width="454" height="229" alt="ptx system structure" src="https://github.com/user-attachments/assets/34ba5cb0-9243-4f88-ab36-36ad1badd932" />
+![Bild 2025-08-20 kl  16 31](https://github.com/user-attachments/assets/821ef340-0d81-4daa-be04-b25e9bccb3f7)
 
 If we look at the world solar map showing annual sunhours of DNI (direct normal irradiation), its evident that we produce solar energy in two ways. 
 1.	Solar only at DNI >2000h/year
@@ -166,11 +166,7 @@ We also developed a Suntehtics CHP2X simulation App that can be used to simulate
 
 All commodities that may be produced and sold in the Sunthetics plants can generate much higher revenues than typical PV plants, and the added bonus is that the Agrisolar activities is a great help for the planet as we also produce water and food on the solar fields. And todays emerging new technology of robitisation of agriculture and bio-tech in fertilizers and other means for avoiding the use of pesticides, we can improve the whole value chain of energy, water and food. 
  
-![produce commodities](https://github.com/user-attachments/assets/fd914743-a3b7-44bc-881e-5adc566fe6f7)
-
-<img width="402" height="241" alt="estimated revenue" src="https://github.com/user-attachments/assets/d85ca721-0d89-4062-a052-10f26fad0cc0" />
-
-![cumulative cash](https://github.com/user-attachments/assets/aa410e87-22d5-43a5-83de-7e21afab0783)
+![Bild 2025-08-20 kl  16 34](https://github.com/user-attachments/assets/51e093fa-350e-41a9-8bd3-ab1c6224ffb5)
 
 #11.	Safety, maintenance and lifecycle costs
 
