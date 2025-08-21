@@ -10,6 +10,8 @@ The Sunthetics CHP2X projects is continuously updated and here is a selection of
 
 ![Bild 2025-08-21 kl  11 42](https://github.com/user-attachments/assets/f27eb493-3aab-4799-ba76-f26553e921f3)
 
+***
+
 ### Sunthetics Myrhagen
 
 ![Bild 2025-08-21 kl  11 42 (1)](https://github.com/user-attachments/assets/0c7b51ce-a5ad-4887-b799-4b7700c797dc)
