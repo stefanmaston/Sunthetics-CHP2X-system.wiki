@@ -12,9 +12,6 @@ As we stated on our website:
 
 The Open Source Energy Project includes the "Energy based value tree", that solar is used for making the planet clean again. 
 
-![Bild 2025-08-20 kl  16 22](https://github.com/user-attachments/assets/9b63a29c-e19f-4ff0-8637-6d7f9a97e393)
-
-
 ## Sunthetics Open Source Energy Manifesto
 
 ### 1. Our Vision
