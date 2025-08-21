@@ -29,7 +29,7 @@ This is our "know-how" that gives Sunthetics a competitive advantage and secures
 •	Patented technologies: solar collectors, SCWE reactor, DAC units, steam expander generators.
 •	Production methods & material logistics: supply chains, factory processes, optical geometry.
 •	System integration & optimization: technical details that give us lower CAPEX/OPEX than the competition.
-•	Certification & Operation: only Sunthetics certifies and operates "true CHP2X systems".
+•	Certification & Operation: only Sunthetics own and supervice the certificates worldwide, certifies and commission plants, and operates "true CHP2X systems". 
 
 ### 4. Revenue models in the Open Source framework
 
