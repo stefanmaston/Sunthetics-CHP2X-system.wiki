@@ -3,7 +3,7 @@ Regulatory Compliance – Sunthetics CHP2X & CHP units
 ![Bild 2025-08-20 kl  16 31](https://github.com/user-attachments/assets/24138d61-e23a-4877-bd0e-243eb1f5db4b)
 
 
-1. Sunthetics CHP2X Central Plant (production of solar methanol & electricity/heat)
+### 1. Sunthetics CHP2X Central Plant (production of solar methanol & electricity/heat)
 
 Checklist – Compliance & Certification:
 * RED III (2023/2413): Ensure that the plant qualifies as a renewable energy source.
@@ -18,7 +18,7 @@ Checklist – Compliance & Certification:
 * Grid Code Compliance: Ensure compatibility with national TSO/DSO for grid connectivity.
 * Monitoring & Reporting: Establish systems for measuring, offsetting, emissions reporting, and RFNBO traceability.
 
-2. Sunthetics CHP Aggregates (distributed cogeneration at customer's site)
+### 2. Sunthetics CHP Aggregates (distributed cogeneration at customer's site)
 
 Checklist – Compliance & Certification:
 * GAR (Gas Appliance Regulation 2016/426): Mandatory for appliances that burn gas/methanol. Requires testing and CE marking via a notified body.
@@ -33,7 +33,7 @@ Checklist – Compliance & Certification:
 * Fuel Certification: If the customer wants to report used energy as "green", RFNBO-certified methanol is required.
 * Local Permits: Installation permits, fire protection, noise, possibly building permits depending on the country.
 
-Difference in focus:
+### Difference in focus:
 * The CHP2X plants → focus on RFNBO, RED III and industrial safety (PED, ATEX, environment).
 * The CHP energizers → focus on product standards, the CE package (GAR, EN 50465, PED, EMC/LVD, Machinery), and grid compliance.
 
