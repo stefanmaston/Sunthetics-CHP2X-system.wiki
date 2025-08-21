@@ -1,6 +1,6 @@
 ## Sunthetics CHP2X as an Open Source Energy Project
 
-This is a different way to build sustainability and resilience on planet earth, and to mutually share resources for everyone's need, is essential for all, and it fits well with the motto "Do ut des" (I give, so can you), and we all earn back by also sharing the revenues from the plants operations. 
+This is a different way to build sustainability and resilience on planet earth, and to mutually share resources for everyone's need, is essential for all, and it fits well with the motto "Do ut des" (I give, so can you), and we all earn back by sharing the investments as well as revenues from the plants operations. 
 
 Thats also why we are here at Github with the Sunthetics project, this the home of the planetary Open Source community. 
 
