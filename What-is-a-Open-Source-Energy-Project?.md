@@ -8,7 +8,7 @@ As we stated on our website:
 
 **"Create your future with our Sunthetics CHP2X power plants, A combined heat and power to x (CHP2X) hybrid solar energy plant that captures carbon dioxide from the air and produces stored energy in commodities such as solar fuels, pure water, oxygen, and food products. This enables the production of renewable energy, heat, cooling, and other applications 24/7 year-round."**
 
-![Bild 2025-08-20 kl  16 31](https://github.com/user-attachments/assets/987e4533-8137-4bf1-a7c5-588cb84d6154)
+![Bild 2025-08-20 kl  16 22](https://github.com/user-attachments/assets/9b63a29c-e19f-4ff0-8637-6d7f9a97e393)
 
 
 ## Sunthetics Open Source Energy Manifesto
