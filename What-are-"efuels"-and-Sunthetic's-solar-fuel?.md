@@ -23,8 +23,9 @@ Sunthetics is developing a special type of e-fuel using solar energy:
 •	Circular carbon dioxide use via direct sequestration from air or sea.
 •	Efficient development through data-driven process design.
 This means that Sunthetic's solar fuel has a very promising environmental profile – with high climate responsibility and low extra emissions – and is in line with the principle of sustainability-driven innovation.
-Summary
+
 <img width="470" height="172" alt="sunfuel tabell" src="https://github.com/user-attachments/assets/f1b8788c-ee4d-4940-8bf1-d570337e18d8" />
+
 ### Conclusion
 E-fuels are a crucial part of the sustainable energy system of the future, especially where batteries cannot replace fossil fuels. Their drop-in properties and climate neutrality make them attractive, although efficiency and costs remain obstacles.
 Sunthetics takes it a step further by using advanced high performance solar energy and AI-accelerated technology – which streamlines production and amplifies climate benefits. This makes their solar fuel a promising and conceptually advanced solution for large-scale, sustainable fuel production.
