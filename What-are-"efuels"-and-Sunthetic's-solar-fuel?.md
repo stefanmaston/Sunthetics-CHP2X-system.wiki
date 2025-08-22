@@ -13,12 +13,14 @@ Electrofuels, often referred to as e-fuels, are synthetic fuels that act as drop
 ### Challenges:
 •	Low energy efficiency and high costs: Production is energy-intensive – a large part of the cost is in renewable electricity for electrolysis.
 •	Limited current production: The technology is still in its infancy, with few large-scale facilities today.
-Sunthetic's solar fuel and its environmental properties
+
+### Sunthetic's solar fuel and its environmental properties
 Sunthetics is developing a special type of e-fuel using solar energy:
 •	Their Balanced Carbon Cycle Concept (B3C) binds CO₂ from air or ocean and converts it into liquid fuel through high-temperature solar collectors – a kind of solar-powered PowertoX process.
 •	Solar technology enables a closed and circular CO₂ cycle, minimizing climate impact.
 •	Sunthetics also uses AI-assisted machine learning to optimize reactors and processes with far fewer experiments, increasing development efficiency and reducing resource and energy requirements.
-### This solution thus combines:
+
+### The Sunthetics solution thus combines:
 •	Renewable solar energy instead of other electricity production.
 •	Circular carbon dioxide use via direct sequestration from air or sea.
 •	Efficient development through data-driven process design.
