@@ -24,7 +24,7 @@ The Sunthetics CHP2X projects is continuously updated and here is a selection of
 
 ***
 
-Sunthetics Visby Österby
+### Sunthetics Visby Österby
 
 ![Bild 2025-08-21 kl  11 43 (1)](https://github.com/user-attachments/assets/b5baf5d8-84eb-4492-879c-bab2ab208a1e)
 
