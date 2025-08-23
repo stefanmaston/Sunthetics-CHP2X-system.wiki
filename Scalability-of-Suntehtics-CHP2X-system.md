@@ -54,7 +54,9 @@ The railway (19th century): The first sections were built with private capital, 
 
 The compound effect means that Sunthetics technology that starts on a small scale can scale exponentially without relying as much on external capital as a majority of technology shifts usually required. And leverage learning curves to increase yield per new unit over time is an important factor. We also notice examples when the new established market enabled dominance before any competitors had time to react. This can be seen in recent examples as Apple, Tesla or OpenAi, that became dominant players on their respective market in a very short time scale. 
 
-The historical pattern is clear: When ROI is high enough and the reinvestment rate is systematically built-in, the technology will reach global dominance within 20-30 years. It's the same curve you see now with Sunthetics CHP2X – but now with a significantly higher multiplier than in railways, cars, IT, smartphones or solar/wind power. Sunthetics CHP2X is probably a unique technology in energy sector. 
+The historical pattern is clear: When ROI is high enough and the reinvestment rate is systematically built-in, the technology will reach global dominance within 20-30 years. 
+
+It's the same curve you see now with Sunthetics CHP2X – but now with a significantly higher multiplier than in railways, cars, IT, smartphones or solar/wind power. Sunthetics CHP2X is probably a unique technology in energy sector. 
 
 
 
