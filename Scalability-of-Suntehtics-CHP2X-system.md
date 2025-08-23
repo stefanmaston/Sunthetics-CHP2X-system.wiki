@@ -21,7 +21,7 @@ The main parameters we need to manage is:
 * Vertical Integration
 * Scalability
 
-In this case we notice that Sunthetics system is 100% on all these parameters inluding the CAPEX and OPEX that are low even compared to mass produced solar cell panels, that is the lowest cost energy since before. And we do enable high profits that are shared with investors and users alike so everyone benefits from the activity, including planet earth and the environment itself. 
+In this case we notice that Sunthetics system is 100% on all these parameters inluding the CAPEX and OPEX that are low even compared to mass produced solar cell plants, that is the lowest cost energy since before. And we do enable high profits that are shared with investors and users alike so everyone benefits from the activity, including planet earth and the environment itself. 
 
 ### 25 year expansion
 
