@@ -1,6 +1,6 @@
 ### Summary
 
-<img width="800" height="700" alt="4f3a0e9d468fabf37aa760c392b40fe9dc2160e7352dac27d24638e638834e23" src="https://github.com/user-attachments/assets/6347cbea-7e71-41c5-800b-dfaaa1cb5335" />
+<img width="700" height="700" alt="4f3a0e9d468fabf37aa760c392b40fe9dc2160e7352dac27d24638e638834e23" src="https://github.com/user-attachments/assets/6347cbea-7e71-41c5-800b-dfaaa1cb5335" />
 
 Sunthetics CHP2X system that is a vertically integrated structure with its integrated Open Source Energy mechanism and the Energy as a Service (EaaS) to all solar energy users, may be expanded as demand progress with none of the typical bottlenecks that we usually see in energy industry almost everywhere. Sunlight is falling on to the earth surface in a huge surplus on the planet, and the Sunthetics technology enhances this opportunity as we need less land areas to fill the energy use gaps. 
 
