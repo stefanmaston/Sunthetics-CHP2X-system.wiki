@@ -25,7 +25,7 @@ In this case we notice that Sunthetics system is 100% on all these parameters in
 
 ### 25 year expansion
 
-The scaling during a 25 year period allow Sunthetics to cover all energy used at less than 0,5% of earth land area, or just small parts of the "solar belt", so that combined with the "off-grid" capability of the Sunthetics plants that produce a solar fuel instead of electric power in the solar fields creates actual real feasibility for growth have never been in the energy sector before. 
+The scaling during a 25 year period allow Sunthetics to cover all energy used at less than 0,5% of earth land area, or just small parts of the "solar belt", so that combined with the "off-grid" capability of the Sunthetics plants that produce a solar fuel instead of electric power in the solar fields, also creates an actual real feasibility for growth that have never been possible in the energy sector before. 
 
 
 
