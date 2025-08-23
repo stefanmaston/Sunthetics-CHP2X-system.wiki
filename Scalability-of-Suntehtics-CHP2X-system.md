@@ -8,7 +8,7 @@ Sunlight is falling on to the earth surface in a huge surplus on the planet, and
 
 Sunthetics doesn't need any large scale power grid substations or transformers to produce solar fuels, and it manages carbon capture and water capture from air in the fuel production system itself, stores energy in solar fuels, distribute the fuels to distributed generation facilities that are connected in buildings locally. 
 
-This system has a more complex manufacturing and certification structure, but it has a reduction in costs, and removes all typical bottlenecks including permission waiting time, no commissioning time, and comes down near zero lead time compared to the large scale projects elsewhere. 
+This system has a more complex manufacturing and certification structure, but it has a reduction in costs, may be located anywhere, even far away from the power grid, and Sunthetics removes all typical bottlenecks including permission waiting time, no commissioning time, and comes down near zero lead time compared to the large scale projects elsewhere. 
 
 ### Scalability Scorecard Radar Comparison
 
