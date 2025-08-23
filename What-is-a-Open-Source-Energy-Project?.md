@@ -42,6 +42,7 @@ We combine openness with a long-term sustainable business model:
 2.	Construction and operation as a service – we build and own the facilities, as the "Red Hat for energy".
 3.	Advanced component licenses - open drawings, but critical modules require a license.
 4.	Certification & compliance – we offer certified systems that meet EU/US/ISO standards.
+Power and heat generators (CHP gensets) in a wide power range suitable for all, 
 
 ### 5. Why Open Source Energy?
 * Global adoption – more actors dare to join when the foundation is open.
