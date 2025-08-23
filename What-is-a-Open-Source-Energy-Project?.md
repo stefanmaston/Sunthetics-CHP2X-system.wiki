@@ -25,7 +25,7 @@ The Linux kernel equivalent. The open layer that everyone can use, build on and 
 •	SUN Token architecture – open specification for revenue sharing and utility trading linked to energy. Open platform for everyone, including retail 
 •	System architecture (API/SDK) – open description of how CHP2X plants, CHP generators and the energy market are connected.
 •	Integration to DeFi & Finance – Open APIs for third-party developers and financial actors.
-•	
+
 
 ### 3. Proprietary "Drivers" (Protected Layer)
 
@@ -38,11 +38,11 @@ This is our "know-how" that gives Sunthetics a competitive advantage and secures
 ### 4. Revenue models in the Open Source framework
 
 We combine openness with a long-term sustainable business model:
-1.	Revenue Sharing via SUN Token – all investors, partners, and users can share in the returns.
-2.	Construction and operation as a service – we build and own the facilities, as the "Red Hat for energy".
-3.	Advanced component licenses - open drawings, but critical modules require a license.
-4.	Certification & compliance – we offer certified systems that meet EU/US/ISO standards.
-Power and heat generators (CHP gensets) in a wide power range suitable for all, 
+1. Revenue Sharing via SUN Token – all investors, partners, and users can share in the returns.
+2. Construction and operation as a service – we build and own the facilities, as the "Red Hat for energy".
+3. Advanced component licenses - open drawings, but critical modules require a license.
+4. Certification & compliance – we offer certified systems that meet EU/US/ISO standards.
+5. Power and heat generators (CHP gensets) in a wide power range suitable for all with EaasS contract. 
 
 ### 5. Why Open Source Energy?
 * Global adoption – more actors dare to join when the foundation is open.
