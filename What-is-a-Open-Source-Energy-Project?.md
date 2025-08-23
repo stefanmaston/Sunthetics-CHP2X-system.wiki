@@ -44,10 +44,10 @@ We combine openness with a long-term sustainable business model:
 4.	Certification & compliance – we offer certified systems that meet EU/US/ISO standards.
 
 ### 5. Why Open Source Energy?
-•	Global adoption – more actors dare to join when the foundation is open.
-•	Transparency – increases the trust of investors, regulators, and communities.
-•	Innovation – developers and researchers can build on the Sunthetics "Kernel".
-•	Scalability – we can expand faster than with a fully closed model.
+* Global adoption – more actors dare to join when the foundation is open.
+* Transparency – increases the trust of investors, regulators, and communities.
+* Innovation – developers and researchers can build on the Sunthetics "Kernel".
+* Scalability – we can expand faster than with a fully closed model.
 
 
 
