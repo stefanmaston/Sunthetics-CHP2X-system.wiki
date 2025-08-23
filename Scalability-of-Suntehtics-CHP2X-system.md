@@ -46,11 +46,9 @@ The railway (19th century): The first sections were built with private capital, 
 
 ### Conclusion
 
-The compound effect means that a technology that starts on a small scale can:
-1. Scale exponentially without relying on external capital.
-2. Leverage learning curves to increase yield per new unit over time.
-3. Establish market dominance before competitors have time to react.
+The compound effect means that a technology that starts on a small scale can scale exponentially without relying on external capital, and leverage learning curves to increase yield per new unit over time, and we also notice examples when the new established market enabled dominance before any competitors had time to react. This can be seen in recent examples as Apple, Tesla or OpenAi, that became dominant players on their respective market in a very short time scale.
 
-The historical pattern is clear: when ROI is high enough and the reinvestment rate is systematically built-in, the technology will reach global dominance within 20-30 years. It's the same curve you see now with CHP2X – but with a significantly higher multiplier than in railways, cars, IT or solar/wind.
+The historical pattern is clear: when ROI is high enough and the reinvestment rate is systematically built-in, the technology will reach global dominance within 20-30 years. It's the same curve you see now with CHP2X – but with a significantly higher multiplier than in railways, cars, IT or solar/wind. 
+
 
 
