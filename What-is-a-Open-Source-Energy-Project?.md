@@ -18,7 +18,7 @@ The Open Source Energy Project includes the "Energy based value tree", that sola
 
 Sunthetics' CHP2X is more than an energy technology – it is a global platform for accelerating the energy transition. By opening up parts of our architecture in the same way that the Linux kernel opened up the IT world, we want to create a robust, transparent, and global ecosystem where everyone can contribute. At the same time, we ensure sustainable financing by owning, operating and further developing the facilities themselves and the most critical technologies under Sunthetic's auspices in collaboration with Sunthetic's industrial consortium group and local partners, landowners and everyone who invests in the project. 
 
-### 2. Sunthetics Kernel (Open Layer)
+### 2. Sunthetics "Kernel" (Open Layer)
 
 The Linux kernel equivalent. The open layer that everyone can use, build on and integrate.
 •	SEAS protocol & Proof-of-Energy – standard for measuring, validating and tokenizing energy.
@@ -27,7 +27,7 @@ The Linux kernel equivalent. The open layer that everyone can use, build on and 
 •	Integration to DeFi & Finance – Open APIs for third-party developers and financial actors.
 •	
 
-### 3. Proprietary Drivers (Protected Layer)
+### 3. Proprietary "Drivers" (Protected Layer)
 
 This is our "know-how" that gives Sunthetics a competitive advantage and secures the business model.
 •	Patented technologies: solar collectors, SCWE reactor, DAC units, steam expander generators.
