@@ -29,7 +29,7 @@ The main parameters we need to manage is:
 
 In this case we notice that Sunthetics system is 100% on all these parameters inluding the CAPEX and OPEX that are low even compared to mass produced solar cell plants, that is the lowest cost energy since before. And we do enable high profits that are shared with investors and users alike so everyone benefits from the activity, including planet earth and the environment itself. 
 
-### 25 year expansion
+### 25 year expansion with compounding exponential growth
 
 The scaling during a 25 year period allow Sunthetics to cover all energy used at less than 0,5% of earth land area, or just small parts of the "solar belt", so that combined with the "off-grid" capability of the Sunthetics plants that produce a solar fuel instead of electric power in the solar fields, also creates an actual real feasibility for growth that have never been possible in the energy sector before. 
 
