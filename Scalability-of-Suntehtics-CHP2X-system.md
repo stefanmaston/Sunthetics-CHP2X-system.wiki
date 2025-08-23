@@ -27,7 +27,7 @@ In this case we notice that Sunthetics system is 100% on all these parameters in
 
 The scaling during a 25 year period allow Sunthetics to cover all energy used at less than 0,5% of earth land area, or just small parts of the "solar belt", so that combined with the "off-grid" capability of the Sunthetics plants that produce a solar fuel instead of electric power in the solar fields, also creates an actual real feasibility for growth that have never been possible in the energy sector before. 
 
-<img width="1863" height="800" alt="Sunthetics CHP2X expansion vs world fossil energy and electricity (GW, log scale)" src="https://github.com/user-attachments/assets/96cd046e-a4ff-4cf0-aa9e-8ebc37ae73e4" />
+<img width="1863" height="700" alt="Sunthetics CHP2X expansion vs world fossil energy and electricity (GW, log scale)" src="https://github.com/user-attachments/assets/96cd046e-a4ff-4cf0-aa9e-8ebc37ae73e4" />
 
 The probable expansion rates is illustrated in the graph where we see the time period 2025-2050. 
 
