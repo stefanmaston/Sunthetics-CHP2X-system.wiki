@@ -56,7 +56,7 @@ The compound effect means that Sunthetics technology that starts on a small scal
 
 The historical pattern is clear: When ROI is high enough and the reinvestment rate is systematically built-in, the technology will reach global dominance within 20-30 years. 
 
-It's the same curve you see now with Sunthetics CHP2X – but with a significantly higher multiplier than in railways, cars, IT, smartphones or solar/wind power. Sunthetics CHP2X is a unique technology holding several patented parts, with a unique business model structure, and a unique scalability in energy sector. 
+It's the same curve you see now with Sunthetics CHP2X – but with a significantly higher multiplier than in railways, cars, IT, smartphones or solar/wind power. Sunthetics CHP2X is a unique technology holding several patented parts, with a unique business model structure, vertical integration, and a unique scalability in energy sector. 
 
 
 
