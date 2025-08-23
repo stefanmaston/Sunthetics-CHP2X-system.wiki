@@ -50,7 +50,7 @@ We combine openness with a long-term sustainable business model:
 * Innovation – developers and researchers can build on the Sunthetics "Kernel".
 * Scalability – we can expand faster than with a fully closed model.
 
-Everyone including land owners, agriculture (farm) owners, facility owners, industrial site owners, housing and building owners, remote islands in need of energy, all can innovate with this opportunity and expand their business in collaboration with Sunthetics ecosystem, its vast know-how library, international network of knowledgeable and brilliant people, and enjoy a truly global resource for the whole Sunthetics community. 
+Everyone including land owners, agriculture (farm) owners, facility owners, industrial site owners, housing and building owners, remote islands or whole countries in need of energy, all can innovate with this opportunity and expand their business in collaboration with Sunthetics energy infrastructure ecosystem, its vast know-how library, international network of knowledgeable and brilliant people, and enjoy a truly global resource for the whole Sunthetics community. 
 
 
 
