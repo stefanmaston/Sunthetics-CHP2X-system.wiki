@@ -44,7 +44,7 @@ The probable expansion rates is illustrated in the graph where we see the time p
 
 ### Economic terms
 * Reinvestment ratio: The percentage of profits that are reinvested. High reinvestment ratio drives exponential growth. (In Sunthetics model, 50% → >100% annual capacity growth.)
-* Capital recycling: When cash flows quickly return to new production units, the need for external capital decreases – expansion becomes self-financing.
+* Capital recycling: When cash flows quickly return to new production units, the need for external capital decreases – expansion becomes self-financing and reduces operational financial risks down to near zero, thereby maximizing the capability for high returns to investors.
 * Compound Annual Growth Rate (CAGR): If the expansion is stable year over year, the growth can be described with CAGR. In Sunthetics case, the CAGR in hectares will be >50% – significantly higher than e.g. the solar and wind sectors had in their strongest growth periods.
 
 ### Historical parallels
@@ -54,7 +54,7 @@ The railway (19th century): The first sections were built with private capital, 
 
 The compound effect means that Sunthetics technology that starts on a small scale can scale exponentially without relying as much on external capital as a majority of technology shifts usually required. And leverage learning curves to increase yield per new unit over time is an important factor. We also notice examples when the new established market enabled dominance before any competitors had time to react. This can be seen in recent examples as Apple, Tesla or OpenAi, that became dominant players on their respective market in a very short time scale. 
 
-The historical pattern is clear: When ROI is high enough and the reinvestment rate is systematically built-in, the technology will reach global dominance within 20-30 years. It's the same curve you see now with Sunthetics CHP2X – but with a significantly higher multiplier than in railways, cars, IT, smartphones or solar/wind power. 
+The historical pattern is clear: When ROI is high enough and the reinvestment rate is systematically built-in, the technology will reach global dominance within 20-30 years. It's the same curve you see now with Sunthetics CHP2X – but now with a significantly higher multiplier than in railways, cars, IT, smartphones or solar/wind power. Sunthetics CHP2X is probably a unique technology in energy sector. 
 
 
 
