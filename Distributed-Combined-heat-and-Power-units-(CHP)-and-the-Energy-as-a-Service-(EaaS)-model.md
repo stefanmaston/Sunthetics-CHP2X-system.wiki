@@ -5,8 +5,8 @@ Distributed Combined heat and Power units (CHP) and the Energy as a Service (Eaa
 Sunthetics CHP2X + CHP combines storage, backup and production in one system, with much lower fuel costs than diesel/gas.
 For the energy user, Sunthetics is not just an alternative to energy efficiency, solar cells or diesel generators – it is a combined solution that simultaneously replaces expensive fuel, expensive batteries and unstable electricity grids. Thus, in practice, the comparison becomes:
 1.	Towards energy efficiency → Sunthetics provides a lower cost per saved/produced kWh.
-2.	Against PV+ batteries → Sunthetics provide long-term storage and heat exchange, not just electricity.
-3.	Against diesel/gas → Sunthetics provides 5-10× lower operating costs.
+2.	Compared to PV+ batteries → Sunthetics provide long-term storage and heat exchange, not just electricity.
+3.	Compared to diesel/gas → Sunthetics provides 5-10× lower operating costs.
 
 We arrange power trading services at utility level and enable energy consumers to earn money from grid support trading and carbon free solar energy in power balancing, more than a few hours but now we make renewable energy available all year around at 100% capacity factor, and with the Sunthetics seasonal energy storage capability. 
 
