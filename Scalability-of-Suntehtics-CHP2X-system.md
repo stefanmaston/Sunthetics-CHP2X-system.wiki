@@ -12,7 +12,7 @@ This system has a more complex manufacturing and certification structure, but it
 
 ### Scalability Scorecard Radar Comparison
 
-The scalability is higher than the planets total energy use of 170 000TWh for all fossil fuels and electric power we humans consume each year. Sunthetics plants that use 1/10th of the land area compared to there solar technologies when producing electrofuels (power to x). 
+The scalability is higher than the planets total energy use of 170 000TWh for all fossil fuels and electric power we humans consume each year. Sunthetics plants that use 1/10th of the land area compared to most other (or maybe all other) solar technologies, when producing electrofuels (power to x). 
 
 ![Bild 2025-08-22 kl  23 38](https://github.com/user-attachments/assets/a489c008-de81-4418-b928-b8dff3a375de)
 
