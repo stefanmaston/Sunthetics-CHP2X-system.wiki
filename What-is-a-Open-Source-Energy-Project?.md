@@ -21,19 +21,19 @@ Sunthetics' CHP2X is more than an energy technology – it is a global platform 
 ### 2. Sunthetics "Kernel" (Open Layer)
 
 The Linux kernel equivalent. The open layer that everyone can use, build on and integrate.
-•	SEAS protocol & Proof-of-Energy – standard for measuring, validating and tokenizing energy.
-•	SUN Token architecture – open specification for revenue sharing and utility trading linked to energy. Open platform for everyone, including retail 
-•	System architecture (API/SDK) – open description of how CHP2X plants, CHP generators and the energy market are connected.
-•	Integration to DeFi & Finance – Open APIs for third-party developers and financial actors.
+* SEAS protocol & Proof-of-Energy – standard for measuring, validating and tokenizing energy.
+* SUN Token architecture – open specification for revenue sharing and utility trading linked to energy. Open platform for everyone, including retail 
+* System architecture (API/SDK) – open description of how CHP2X plants, CHP generators and the energy market are connected.
+* Integration to DeFi & Finance – Open APIs for third-party developers and financial actors.
 
 
 ### 3. Proprietary "Drivers" (Protected Layer)
 
 This is our "know-how" that gives Sunthetics CHP2X platform a competitive advantage and secures the business model.
-•	Patented technologies: solar collectors, SCWE reactor, DAC units, steam expander generators.
-•	Production methods & material logistics: supply chains, factory processes, optical geometry.
-•	System integration & optimization: technical details that give us lower CAPEX/OPEX than the competition.
-•	Certification & Operation: only Sunthetics own and supervice the certificates worldwide, certifies and commission plants, and operates "true Sunthetics CHP2X systems". 
+* Patented technologies: solar collectors, SCWE reactor, DAC units, steam expander generators.
+* Production methods & material logistics: supply chains, factory processes, optical geometry.
+* System integration & optimization: technical details that give us lower CAPEX/OPEX than the competition.
+* Certification & Operation: only Sunthetics own and supervice the certificates worldwide, certifies and commission plants, and operates "true Sunthetics CHP2X systems". 
 
 ### 4. Revenue models in the Open Source framework
 
