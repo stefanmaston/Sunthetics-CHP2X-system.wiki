@@ -8,6 +8,8 @@ Sunthetics EaaS is based on the use of solar energy all year around, combined wi
 
 <img width="2379" height="500" alt="Profit sharing map per region (EaaS 50:50) with cost ≈ $0 022:kWh" src="https://github.com/user-attachments/assets/9f6baa8c-4c0b-46e7-8ecb-5e6b7f338605" />
 
+The model need to accommodate changes in regulations or policy that affects the economy of EaaS returns, and the solar fuel production cost itself that is also governed by regulations, so the presented diagram is a indication of how this works over time, but we can notice that utilizing solar energy annually every month enables a energy cost reduction all year around, not only in the summer months etc. 
+
 Another parameter in the business model of power to x is the typical sales of the electrofuel to large scale bulk capacity buyers. We noticed that our power range of CHP generator sets actually represents large scale fuel buyers with already one to a few units per hectare, and the headroom for pricing is different compared to bulk trading of fuels.  
 
 <img width="1434" height="500" alt="Risk–Return Matrix: Bulk Metanol vs EaaS CHP (25y)" src="https://github.com/user-attachments/assets/2d9d006c-925f-4f1d-9c7a-b8ab6f2b5fb6" />
