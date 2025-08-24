@@ -12,6 +12,7 @@ Thus, in practice, the comparison becomes:
 
 When solar energy becomes available all year around, at low cost, we change our view of solar all together. 
 
+
 <img width="2000" height="500" alt="Table energy saving options" src="https://github.com/user-attachments/assets/2de215c8-bdd0-4492-b2ac-b5d9629e3ac0" />
 
 We arrange power trading services at utility level and enable energy consumers to earn money from grid support trading and carbon free solar energy in power balancing, more than a few hours but now we make renewable energy available all year around at 100% capacity factor, and with the Sunthetics seasonal energy storage capability. 
