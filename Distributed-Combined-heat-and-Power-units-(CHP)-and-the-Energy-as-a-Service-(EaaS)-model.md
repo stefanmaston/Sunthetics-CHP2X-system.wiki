@@ -8,6 +8,8 @@ For the energy user, Sunthetics is not just an alternative to energy efficiency,
 2.	Compared to PV+ batteries → Sunthetics provide long-term storage and heat exchange, not just electricity.
 3.	Compared to diesel/gas → Sunthetics provides 5-10× lower operating costs.
 
+<img width="1500" height="600" alt="Table energy saving options" src="https://github.com/user-attachments/assets/2421266e-3f8f-4cdb-afd5-1f885e2b720a" />
+
 We arrange power trading services at utility level and enable energy consumers to earn money from grid support trading and carbon free solar energy in power balancing, more than a few hours but now we make renewable energy available all year around at 100% capacity factor, and with the Sunthetics seasonal energy storage capability. 
 
 Sunthetics EaaS is based on the use of solar energy all year around, combined with profit sharing, and we change the energy industry altogether. We have mapped the cost structure of many regional areas worldwide and notice the fact that producing solar energy in the "solar belt" is low cost and energy use is expensive. So what happened when we enable production and storage of renewable energy where its low cost and distribute that energy to high cost areas? How much does this benefit the energy users? 
