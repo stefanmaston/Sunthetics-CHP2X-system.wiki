@@ -4,7 +4,7 @@
 
 Sunthetics CHP2X system, that is a vertically integrated structure with its integrated Open Source Energy mechanism and the Energy as a Service (EaaS) available to all solar energy users, may be expanded as demand increases, with none of the typical bottlenecks that we usually see in energy industry. 
 
-Sunlight is falling on to the earth surface in a huge surplus on the planet, and the Sunthetics technology enhances this opportunity as we need less land areas to fill the energy use gaps. 
+Sunlight is falling on to the earth surface in a huge surplus on the planet, and the Sunthetics technology enhances this opportunity as we need less land areas to fill the energy use demand. 
 
 Sunthetics is it's own self sufficient system, and doesn't need any large scale power grid substations or transformers or feed of carbon dioxide or water from external sources, to produce solar fuels. Sunthetics CHP2X manages carbon capture and water capture from air in the fuel production system itself, and stores energy in solar fuels. The fuels are distributed in a tokenized blockchain based trading and logistics system to distributed generation facilities, that are connected in buildings locally. 
 
