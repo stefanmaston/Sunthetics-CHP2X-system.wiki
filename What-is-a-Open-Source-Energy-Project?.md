@@ -2,7 +2,7 @@
 
 This is a different way to build sustainability and resilience on planet earth, and to mutually share resources for everyone's need, is essential for all, and it fits well with the motto "Do ut des" (I give, so can you), and we all earn back by sharing the investments as well as revenues from the plants operations. 
 
-Thats also why we are here at Github with the Sunthetics project, this the home of the planetary Open Source community. 
+Thats also why we are here at Github with the Sunthetics project, this the home of earths largest Open Source community. 
 
 As we stated on our website: 
 
@@ -10,13 +10,13 @@ As we stated on our website:
 
 ![Bild 2025-08-21 kl  14 45](https://github.com/user-attachments/assets/6ef41796-99b5-49a0-a287-9041288b04d2)
 
-The Open Source Energy Project includes the "Energy based value tree", that solar is used for making the planet clean again. 
+The Sunthetics Open Source Energy Project includes the "Energy based value tree", where solar energy is used for making the planet clean and healthy again, with economic benefit for all. 
 
 ## Sunthetics Open Source Energy Manifesto
 
 ### 1. Our Vision
 
-Sunthetics' CHP2X is more than an energy technology – it is a global platform for accelerating the energy transition. By opening up parts of our architecture in the same way that the Linux kernel opened up the IT world, we want to create a robust, transparent, and global ecosystem where everyone can contribute. At the same time, we ensure sustainable financing by owning, operating and further developing the facilities themselves and the most critical technologies under Sunthetic's auspices in collaboration with Sunthetic's industrial consortium group and local partners, landowners and everyone who invests in the project. 
+Sunthetics' CHP2X is more than an energy technology – it is a global platform for accelerating the energy transition. By opening up parts of our architecture in the same way that the Linux kernel opened up the IT world, we want to create a robust, transparent, and global ecosystem where everyone can contribute. At the same time, we ensure sustainable financing by owning, operating and further developing the CHP2X facilities themselves, and the most critical technologies and certifications etc, under Sunthetics auspices in collaboration with Sunthetic's industrial consortium group and local partners in construction, operation and maintanance, landowners and farmers, and everyone who invests in the project. 
 
 ### 2. Sunthetics "Kernel" (Open Layer)
 
@@ -29,7 +29,7 @@ The Linux kernel equivalent. The open layer that everyone can use, build on and 
 
 ### 3. Proprietary "Drivers" (Protected Layer)
 
-This is our "know-how" that gives Sunthetics a competitive advantage and secures the business model.
+This is our "know-how" that gives Sunthetics CHP2X platform a competitive advantage and secures the business model.
 •	Patented technologies: solar collectors, SCWE reactor, DAC units, steam expander generators.
 •	Production methods & material logistics: supply chains, factory processes, optical geometry.
 •	System integration & optimization: technical details that give us lower CAPEX/OPEX than the competition.
