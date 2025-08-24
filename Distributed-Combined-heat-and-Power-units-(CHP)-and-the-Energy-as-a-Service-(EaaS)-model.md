@@ -6,7 +6,7 @@ We arrange power trading services at utility level and enable energy consumers t
 
 Sunthetics EaaS is based on the use of solar energy all year around, combined with profit sharing, and we change the energy industry altogether. We have mapped the cost structure of many regional areas worldwide and notice the fact that producing solar energy in the "solar belt" is low cost and energy use is expensive. So what happened when we enable production and storage of renewable energy where its low cost and distribute that energy to high cost areas? How much does this benefit the energy users? 
 
-<img width="2379" height="500" alt="Profit sharing map per region (EaaS 50:50) with cost ≈ $0 022:kWh" src="https://github.com/user-attachments/assets/9f6baa8c-4c0b-46e7-8ecb-5e6b7f338605" />
+<img width="2379" height="600" alt="Profit sharing map per region (EaaS normalized) 50% Customer – 50% Sunthetics, rest = variation" src="https://github.com/user-attachments/assets/fccc3a5d-ce6c-460c-b360-8ca5f14137ed" />
 
 The model need to accommodate changes in regulations or policy that affects the economy of EaaS returns, and the solar fuel production cost itself that is also governed by regulations, so the presented diagram is a indication of how this works over time, but we can notice that utilizing solar energy annually every month enables a energy cost reduction all year around, not only in the summer months etc. 
 
