@@ -2,6 +2,12 @@ Distributed Combined heat and Power units (CHP) and the Energy as a Service (Eaa
 
 ![Bild 2025-08-20 kl  16 29](https://github.com/user-attachments/assets/982bc65e-f084-4ffb-a5f9-29e0dab31503)
 
+Sunthetics CHP2X + CHP combines storage, backup and production in one system, with much lower fuel costs than diesel/gas.
+For the energy user, Sunthetics is not just an alternative to energy efficiency, solar cells or diesel generators – it is a combined solution that simultaneously replaces expensive fuel, expensive batteries and unstable electricity grids. Thus, in practice, the comparison becomes:
+1.	Towards energy efficiency → Sunthetics provides a lower cost per saved/produced kWh.
+2.	Against PV+ batteries → Sunthetics provide long-term storage and heat exchange, not just electricity.
+3.	Against diesel/gas → Sunthetics provides 5-10× lower operating costs.
+
 We arrange power trading services at utility level and enable energy consumers to earn money from grid support trading and carbon free solar energy in power balancing, more than a few hours but now we make renewable energy available all year around at 100% capacity factor, and with the Sunthetics seasonal energy storage capability. 
 
 Sunthetics EaaS is based on the use of solar energy all year around, combined with profit sharing, and we change the energy industry altogether. We have mapped the cost structure of many regional areas worldwide and notice the fact that producing solar energy in the "solar belt" is low cost and energy use is expensive. So what happened when we enable production and storage of renewable energy where its low cost and distribute that energy to high cost areas? How much does this benefit the energy users? 
