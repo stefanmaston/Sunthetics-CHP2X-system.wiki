@@ -8,7 +8,7 @@ For the energy user, Sunthetics is not just an alternative to energy efficiency,
 2.	Compared to PV+ batteries → Sunthetics provide long-term storage and heat exchange, not just electricity.
 3.	Compared to diesel/gas → Sunthetics provides 5-10× lower operating costs.
 
-<img width="1500" height="500" alt="Table energy saving options" src="https://github.com/user-attachments/assets/2421266e-3f8f-4cdb-afd5-1f885e2b720a" />
+<img width="2000" height="500" alt="Table energy saving options" src="https://github.com/user-attachments/assets/2de215c8-bdd0-4492-b2ac-b5d9629e3ac0" />
 
 We arrange power trading services at utility level and enable energy consumers to earn money from grid support trading and carbon free solar energy in power balancing, more than a few hours but now we make renewable energy available all year around at 100% capacity factor, and with the Sunthetics seasonal energy storage capability. 
 
