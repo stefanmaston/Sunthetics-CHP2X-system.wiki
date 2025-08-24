@@ -10,7 +10,7 @@ Thus, in practice, the comparison becomes:
 2.	Compared to PV+ batteries → Sunthetics provide long-term storage and heat exchange, not just electricity.
 3.	Compared to diesel/gas → Sunthetics provides 5-10× lower operating costs.
 
-When solar energy becomes available all year around, at low cost, we change our view of solar all together. 
+When solar energy becomes available all year around, at low cost, we change our view of solar all together. We compared a set of energy generator types in the table below. 
 
 
 <img width="2000" height="500" alt="Table energy saving options" src="https://github.com/user-attachments/assets/2de215c8-bdd0-4492-b2ac-b5d9629e3ac0" />
