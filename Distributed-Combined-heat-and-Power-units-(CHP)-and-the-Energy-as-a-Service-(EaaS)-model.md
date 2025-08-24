@@ -1,5 +1,15 @@
-Distributed Combined heat and Power units (CHP) and the Energy as a Service (EaaS) model is developed to enable anyone to install and use their own power generators in their house of facility, and achieve independence from power grid blackouts, high fuel price, short service life of low cost gensets, and limitations in smart grid interactive functionality. 
+Distributed Combined heat and Power units (CHP) and the Energy as a Service (EaaS) model is developed to enable anyone to install and use their own power generators in their house or facility, and achieve independence from power grid blackouts, high fuel prices, high electricity prices, short service life of low cost gensets, and many other limitations in smart grid interactive functionality. 
 
 ![Bild 2025-08-20 kl  16 29](https://github.com/user-attachments/assets/982bc65e-f084-4ffb-a5f9-29e0dab31503)
 
-We arrange power trading services and enable energy consumers to earn money from grid support trading and carbon free solar energy in power balancing all year around with the seasonal energy storage from the Sunthetics system. 
+We arrange power trading services at utility level and enable energy consumers to earn money from grid support trading and carbon free solar energy in power balancing, more than a few hours but now we make renewable energy available all year around at 100% capacity factor, and with the Sunthetics seasonal energy storage capability. 
+
+Sunthetics EaaS is based on the use of solar energy all year around, combined with profit sharing, and we change the energy industry altogether. We have mapped the cost structure of many regional areas worldwide and notice the fact that producing solar energy in the "solar belt" is low cost and energy use is expensive. So what happened when we enable production and storage of renewable energy where its low cost and distribute that energy to high cost areas? How much does this benefit the energy users? 
+
+<img width="2379" height="1380" alt="Profit sharing map per region (EaaS 50:50) with cost ≈ $0 022:kWh" src="https://github.com/user-attachments/assets/234017b2-12cb-4164-b0e7-c54d321000cf" />
+
+Another parameter in the business model of power to x is the typical sales of the electrofuel to large scale bulk capacity buyers. We noticed that our power range of CHP generator sets actually represents large scale fuel buyers with already one to a few units per hectare, and the headroom for pricing is different compared to bulk trading of fuels.  
+
+<img width="1434" height="1097" alt="Risk–Return Matrix: Bulk Metanol vs EaaS CHP (25y)" src="https://github.com/user-attachments/assets/2d9d006c-925f-4f1d-9c7a-b8ab6f2b5fb6" />
+
+
