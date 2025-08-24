@@ -8,7 +8,7 @@ Sunlight is falling on to the earth surface in a huge surplus on the planet, and
 
 Sunthetics is it's own self sufficient system, and doesn't need any large scale power grid substations or transformers or feed of carbon dioxide or water from external sources, to produce solar fuels. Sunthetics CHP2X manages carbon capture and water capture from air in the fuel production system itself, and stores energy in solar fuels. The fuels are distributed in a tokenized blockchain based trading and logistics system to distributed generation facilities, that are connected in buildings locally. 
 
-This system has a more complex manufacturing and certification structure, but it has a very high degree of standardized parts and system design, with substancial reduction in costs, and may be located anywhere, even far away from the power grid. Thereby Sunthetics removes all typical bottlenecks in expansion, including simplification and reduced permission waiting time, no commissioning time, and comes down near zero lead time of planning and construction compared to the large scale projects elsewhere. 
+This system has a more complex manufacturing and certification structure, but it has a very high degree of standardized parts and system design, with substancial reduction in costs, and may be located anywhere, even far away from the power grid. Thereby Sunthetics removes all typical bottlenecks in expansion, including simplification of the project planning, project management and reduced permission waiting time, no commissioning time, and comes down near zero lead time of planning and construction compared to the large scale projects elsewhere. 
 
 ### Scalability Scorecard Radar Comparison
 
