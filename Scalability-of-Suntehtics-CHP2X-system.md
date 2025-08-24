@@ -2,13 +2,13 @@
 
 ![Bild 2025-08-23 kl  10 47](https://github.com/user-attachments/assets/2ca8a413-e6eb-480f-85b4-df0c96597ec9)
 
-Sunthetics CHP2X system that is a vertically integrated structure with its integrated Open Source Energy mechanism and the Energy as a Service (EaaS) to all solar energy users, may be expanded as demand progress with none of the typical bottlenecks that we usually see in energy industry almost everywhere. 
+Sunthetics CHP2X system, that is a vertically integrated structure with its integrated Open Source Energy mechanism and the Energy as a Service (EaaS) available to all solar energy users, may be expanded as demand increases, with none of the typical bottlenecks that we usually see in energy industry. 
 
 Sunlight is falling on to the earth surface in a huge surplus on the planet, and the Sunthetics technology enhances this opportunity as we need less land areas to fill the energy use gaps. 
 
-Sunthetics doesn't need any large scale power grid substations or transformers to produce solar fuels, and it manages carbon capture and water capture from air in the fuel production system itself, stores energy in solar fuels, distribute the fuels to distributed generation facilities that are connected in buildings locally. 
+Sunthetics is it's own self sufficient system, and doesn't need any large scale power grid substations or transformers or feed of carbon dioxide or water from external sources, to produce solar fuels. Sunthetics CHP2X manages carbon capture and water capture from air in the fuel production system itself, and stores energy in solar fuels. The fuels are distributed in a tokenized blockchain based trading and logistics system to distributed generation facilities, that are connected in buildings locally. 
 
-This system has a more complex manufacturing and certification structure, but it has a reduction in costs, and may be located anywhere, even far away from the power grid. Thereby Sunthetics removes all typical bottlenecks including permission waiting time, no commissioning time, and comes down near zero lead time compared to the large scale projects elsewhere. 
+This system has a more complex manufacturing and certification structure, but it has a very high degree of standardized parts and system design, with substancial reduction in costs, and may be located anywhere, even far away from the power grid. Thereby Sunthetics removes all typical bottlenecks in expansion, including simplification and reduced permission waiting time, no commissioning time, and comes down near zero lead time of planning and construction compared to the large scale projects elsewhere. 
 
 ### Scalability Scorecard Radar Comparison
 
@@ -27,7 +27,7 @@ The main parameters we need to manage is:
 * Vertical Integration
 * Scalability
 
-In this case we notice that Sunthetics system is 100% on all these parameters inluding the CAPEX and OPEX that are low even compared to mass produced solar cell plants, that is the lowest cost energy since before. And we do enable high profits that are shared with investors and users alike so everyone benefits from the activity, including planet earth and the environment itself. 
+In this case we notice that Sunthetics system is 100% on all these parameters inluding the CAPEX and OPEX that are low even compared to mass produced solar cell plants, that was the lowest cost energy before Sunthetics CHP2X. Also now the renewable energy intermittency is removed entirely with the CHP2X --> CHP generator units structure, and all runs on 100% solar energy. And we enable high profits that are shared with investors and users alike, so everyone benefits from the activity, including planet earth and the environment itself. 
 
 ### 25 year expansion with compounding exponential growth
 
