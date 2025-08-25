@@ -30,3 +30,5 @@ Another parameter in the business model of power to x is the typical sales of th
 <img width="1434" height="500" alt="Risk–Return Matrix: Bulk Metanol vs EaaS CHP (25y)" src="https://github.com/user-attachments/assets/2d9d006c-925f-4f1d-9c7a-b8ab6f2b5fb6" />
 
 A variation of share between Bulk Metanol vs EaaS CHP can be used as a "throttle mechanism" to minimize trading risks, or regulatory risks, and even out the revenues over time in Sunthetics operations. 
+
+Note: The costs mentioned here is projections of large scale deployment of Sunthetics CHP2X system, and due to many external factors with this new technology, and being it's not yet verified in global scale etc, we emphasize the risks of changes in the projections and predictions outside of our control. 
