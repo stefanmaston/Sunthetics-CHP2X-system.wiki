@@ -24,3 +24,5 @@ This means that Sunthetic's solar fuel has a very promising environmental profil
 ### Conclusion
 E-fuels are a crucial part of the sustainable energy system of the future, especially where batteries cannot replace fossil fuels. Their drop-in properties and climate neutrality make them attractive, although efficiency and costs remain obstacles.
 Sunthetics takes it a step further by using advanced high performance solar energy and AI-accelerated technology – which streamlines production and amplifies climate benefits. This makes their solar fuel a promising and conceptually advanced solution for large-scale, sustainable fuel production.
+
+_Note: The numbers and other details mentioned here are estimates and subject to changes in the projections and predictions as the projects develops._
