@@ -58,5 +58,5 @@ The historical pattern is clear: When ROI is high enough and the reinvestment ra
 
 It's the same curve you see now with Sunthetics CHP2X – but with a significantly higher multiplier than in railways, cars, IT, smartphones or solar/wind power. Sunthetics CHP2X is a unique technology holding several patented parts, with a unique business model structure, vertical integration, and a unique scalability in the energy sector. 
 
-
+_Note: The numbers and other details mentioned here are estimates and subject to changes in the projections and predictions as the projects develops._
 
