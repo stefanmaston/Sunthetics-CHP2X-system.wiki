@@ -51,6 +51,6 @@ Total package is ~1000MW size in the first group of projects, with >50GW being i
 
 ***
 
-Note: Maston group continuously update the projects list with changes, and the above only reflects a small share of the total. 
+_Note: The numbers and other details mentioned here are estimates and subject to changes in the projections and predictions as the projects develops._ 
 
 
