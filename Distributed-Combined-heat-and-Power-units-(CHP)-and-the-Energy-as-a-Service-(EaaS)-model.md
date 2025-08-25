@@ -21,7 +21,7 @@ Sunthetics EaaS is based on the use of solar energy all year around, combined wi
 
 So what happened when we enable production and storage of renewable energy where its low cost and distribute that energy to high cost areas? How much does this benefit the energy users? 
 
-<img width="2379" height="500" alt="All-in variable value (Energy + Grid + Ancillary) vs Sunthetics cost" src="https://github.com/user-attachments/assets/b029c77c-e69d-4a22-a20d-b77259b3cf42" />
+<img width="1979" height="500" alt="Comparison: End-customer vs Wholesale electricity prices (EU, 2024:25)" src="https://github.com/user-attachments/assets/c78f3046-fd0a-4427-9551-c60f77471511" />
 
 The model need to accommodate changes in regulations or policy that affects the economy of EaaS returns, and the solar fuel production cost itself that is also governed by regulations, so the presented diagram is a indication of how this works in different parts of the world, and we can notice that utilizing solar energy annually every month enables a energy cost reduction not only in the summer months, but now this low cost solar energy is available throughout the whole year. 
 
