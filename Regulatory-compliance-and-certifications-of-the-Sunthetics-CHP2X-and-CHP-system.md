@@ -39,3 +39,4 @@ Checklist – Compliance & Certification:
 
 ![Bild 2025-08-21 kl  11 26](https://github.com/user-attachments/assets/aa288f02-e22f-41e1-8d99-e457aaf764d4)
 
+_Note: The numbers and other details mentioned here are estimates and subject to changes in the projections and predictions as the projects develops._
