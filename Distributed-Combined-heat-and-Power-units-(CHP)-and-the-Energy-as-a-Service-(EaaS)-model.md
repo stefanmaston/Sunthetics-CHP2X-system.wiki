@@ -31,4 +31,4 @@ Another parameter in the business model of power to x is the typical sales of th
 
 A variation of share between Bulk Metanol vs EaaS CHP can be used as a "throttle mechanism" to minimize trading risks, or regulatory risks, and even out the revenues over time in Sunthetics operations. 
 
-Note: The costs mentioned here is projections of large scale deployment of Sunthetics CHP2X system, and due to many external factors with this new technology, and being it's not yet verified in global scale etc, we emphasize the risks of changes in the projections and predictions outside of our control. 
+_Note: The numbers and other details mentioned here are estimates and subject to changes in the projections and predictions as the projects develops. _
