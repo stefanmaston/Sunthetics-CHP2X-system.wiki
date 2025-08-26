@@ -1,3 +1,6 @@
+
+![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/1b2ffdc8-0925-4b05-968d-0add7632120e)
+
 ### Summary
 
 ![Bild 2025-08-23 kl  10 47](https://github.com/user-attachments/assets/2ca8a413-e6eb-480f-85b4-df0c96597ec9)
