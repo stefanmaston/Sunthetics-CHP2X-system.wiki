@@ -12,6 +12,8 @@
 
 [ESMA75-1303207761-6258_Digital_Finance_Standing_Committee_Terms_of_Reference.pdf](https://github.com/user-attachments/files/21983685/ESMA75-1303207761-6258_Digital_Finance_Standing_Committee_Terms_of_Reference.pdf)
 
+[Sunthetics SUN compliance matrix EN.pdf](https://github.com/user-attachments/files/21984260/Sunthetics.SUN.compliance.matrix.EN.pdf)
+
 [Checklist for solar projects.pdf](https://github.com/user-attachments/files/21843315/Checklist.for.solar.projects.pdf)
 
 [Sunthetics_CHP2X_10x_Efficiency_Report.pdf](https://github.com/user-attachments/files/21843460/Sunthetics_CHP2X_10x_Efficiency_Report.pdf)
