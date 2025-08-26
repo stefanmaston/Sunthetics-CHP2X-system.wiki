@@ -1,3 +1,6 @@
+
+![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/97f1fd19-bf13-4abb-84ff-bdea5df3794c)
+
 # Summary
 
 The Sunthetics CHP2X projects is continuously updated and here is a selection of important Flagship projects where we work in collaboration with all stakeholders and conduct training of engineers, operators, technicians, administrative and management staff, the "Mastoneer's" that makes the Sunthetics plants work, operate with highest possible capacity and fulfill the target of 100% renewables and Mastons motto "We're having fun, while making a preservable earth a sustainable world". 
