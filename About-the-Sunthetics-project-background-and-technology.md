@@ -94,8 +94,8 @@ The heat storage module is manufactured with stacking of large ”bricks” that
 ![Bild 2025-08-20 kl  16 20](https://github.com/user-attachments/assets/52317410-40bd-4a85-9fed-e448ac69fbd1)
 
 The heat storage has very low heat losses although it is mostly manufactured of ”stone”-like materials, and the insulation is made out of a radiant heat barrier made out of mineral materials (photonic crystals) and of mineral whool fiber sheets.  The heat loss curve from simulations indicates that could potentially be used in seasonal heat storage systems as well. 
- 
-![Bild 2025-08-20 kl  16 21](https://github.com/user-attachments/assets/a749cebc-5d31-4f0a-8428-3e6408877fd3)
+
+![Bild 2025-08-26 kl  22 07](https://github.com/user-attachments/assets/9ed60e99-237d-489b-9e47-e300e61c81a6)
 
 This simple and durable solution has a very low CAPEX that can never be achieved with electrochemical battery systems (the whole heat storage system has lower cost than only the electronics and materials used in batteries). 
 
