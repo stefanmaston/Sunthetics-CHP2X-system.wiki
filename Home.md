@@ -4,7 +4,7 @@ Welcome to the Sunthetics-CHP2X-system wiki!
 
 ![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/3eac5e01-5a55-40ce-906e-de5a482a4624)
 
-# Summary of the Sunthetics Open Source Energy system 
+## Summary of the Sunthetics Open Source Energy system 
 
 We developed a solar energy system design that enable us to capture solar energy and capture carbon + water from the air, and how to produce a solar fuel that is stored and distributed to users with power generators, that replaces traditional fossil energy with renewable dispatchable energy. The system can enable low cost energy, that is solar all the time, all year around, high power capacity, no bottle necks in power grids. Sunthetics is net zero emissions, simple to use, low cost, solar energy. 
 
