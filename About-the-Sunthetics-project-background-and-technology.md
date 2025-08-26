@@ -118,7 +118,7 @@ The reaction is slightly exothermic (~ -49.5 kJ/mol) and takes place in the pres
 
 When we compare the system of CHP2X system and other options using PV panels and AEM, PEM, SOEC electrolsysis combined with Fisher-Tropsch reactors, the total solar field efficiency is different. In the actual solar field total system efficiency becomes a 1:10 difference, and this creates some conclusions. 
 
-<img width="800" height="400" alt="costs comp" src="https://github.com/user-attachments/assets/e534e046-fbac-46b6-93ae-56a930b8a469" />
+<img width="800" height="450" alt="costs comp" src="https://github.com/user-attachments/assets/e534e046-fbac-46b6-93ae-56a930b8a469" />
 
 The Sunthetics system is a better option even if the compared PV panels was given for free to the project! It would not be profitable in the comparison anyway. Or that having that much larger land area used gives a CAPEX cost that is higher for the BOP (balance of plant) costs for all components and construction work at the site. The conclusion became that it’s always more relevant to use the Sunthetics solar field technology as being a industrial process technology proven since long before PV technology came to market, and it has so much higher performance in power to x systems, that its turned out to be impossible for us to replicate any resonable system production rates using PV.panels in the solar field. 
 
