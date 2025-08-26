@@ -3,9 +3,6 @@
 
 # Regulatory Compliance – Sunthetics CHP2X & CHP units
 
-![Bild 2025-08-20 kl  16 31](https://github.com/user-attachments/assets/24138d61-e23a-4877-bd0e-243eb1f5db4b)
-
-
 ### 1. Sunthetics CHP2X Central Plant (production of solar methanol & electricity/heat)
 
 Checklist – Compliance & Certification:
@@ -35,6 +32,8 @@ Checklist – Compliance & Certification:
 * EED – High-efficiency CHP: Verify primary energy savings → open up for support and tax benefits.
 * Fuel Certification: If the customer wants to report used energy as "green", RFNBO-certified methanol is required.
 * Local Permits: Installation permits, fire protection, noise, possibly building permits depending on the country.
+
+![Bild 2025-08-20 kl  16 31](https://github.com/user-attachments/assets/24138d61-e23a-4877-bd0e-243eb1f5db4b)
 
 ### Difference in focus:
 * The CHP2X plants → focus on RFNBO, RED III and industrial safety (PED, ATEX, environment).
