@@ -1,4 +1,7 @@
-Regulatory Compliance – Sunthetics CHP2X & CHP units
+
+![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/63063d3a-4c8a-4b5b-bbfe-76c2cad919bd)
+
+# Regulatory Compliance – Sunthetics CHP2X & CHP units
 
 ![Bild 2025-08-20 kl  16 31](https://github.com/user-attachments/assets/24138d61-e23a-4877-bd0e-243eb1f5db4b)
 
