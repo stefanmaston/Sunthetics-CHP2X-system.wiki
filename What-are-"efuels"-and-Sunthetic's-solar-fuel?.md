@@ -1,3 +1,6 @@
+
+![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/e1459758-03fe-4f05-b253-dca331115b4d)
+
 ### What is electrofuel?
 Electrofuels, often referred to as e-fuels, are synthetic fuels that act as drop-in substitutes for fossil fuels. They are manufactured 
 by producing green hydrogen via electrolysis of water, using renewable electricity. Combining hydrogen with carbon dioxide (CO₂) captured from the atmosphere or industrial emissions. The synthesis takes place through chemical processes such as Fischer Tropsch, methanol synthesis, or methanation, which creates liquid or gaseous hydrocarbon fuels – for example, ediesel, emetanol, e kerosine, emetane and e ammonia.
