@@ -1,9 +1,6 @@
 
 ![Bild 2025-08-18 kl  14 44](https://github.com/user-attachments/assets/6870d07e-fc97-4a4b-b46d-0d9286f97010)
 
-Sunthetics CHP2X system general description 
-www.sunthetics.se
- 
 Content
 1.	Background and purpose of Sunthetics CHP2X power plant design
 2.	System overview of the plant design
