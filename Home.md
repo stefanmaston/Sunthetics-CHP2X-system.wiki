@@ -12,6 +12,8 @@ We developed a solar energy system design that enable us to capture solar energy
 
 The power generators are designed from many years of test of different technologies, the operate with near zero emissions utilizing novel clean engines and the solar fuel that is void of all the contaminants we usually have in fossil fuels. The gensets are easy to use as the heating boiler for a building, are fully automatic, operates with the new grid power flexibility mechanisms, to be able to support the power grids, the building energy use with hot water, heating and electric power (or only power for the ones not using heat). The business model is energy as a service (EaaS) where customers/users enjoy the genset with payment of a low energy cost and additional earnings from grid support. This is a profitable solution to ever increasing energy costs, and a new way to utilize solar energy all year around for all energy consumption, no limits. And we plan to distribute the gensets in many countries as demand requires.  
 
-<img width="612" height="282" alt="Sunthetics solution" src="https://github.com/user-attachments/assets/6cc8d61a-362b-44e9-bf33-2a9411e43f1e" />
+![Bild 2025-09-02 kl  09 00](https://github.com/user-attachments/assets/194da690-c7cd-41e9-84dd-964b8ed1ef58)
+
+
 
 
