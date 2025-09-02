@@ -15,3 +15,5 @@ Added values are Sunthetics carbon capture and production of clean water, and po
 ![Bild 2025-09-02 kl  14 08](https://github.com/user-attachments/assets/066755c3-31a0-4281-b314-8f570026aae8)
 
 See more about the new solution at www.sunthetics.se
+
+_Note: The numbers and other details mentioned here are estimates and subject to changes in the projections and predictions as the projects develops._
