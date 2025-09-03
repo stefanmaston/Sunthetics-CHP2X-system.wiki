@@ -10,7 +10,7 @@ The current imperative to accelerate the energy transition places enormous press
 
 The Sunthetics CHP2X system contributes directly to this transformation by integrating solar thermal collectors with methanol-based energy storage and highly efficient combined heat and power (CHP) generation. Unlike conventional renewable rollouts, Sunthetics CHP2X is designed as a closed-loop system without hydrogen storage or compressors, thereby minimizing both environmental risks and capital costs. The modular design enables high energy yields per hectare and daily distribution of carbon-neutral methanol without long-term hazardous storage. This allows solar and wind capacity expansion to proceed more rapidly while remaining balanced with nature and local communities.
 
-## the six principles
+## The six principles
 To guide this transition, six principles can be highlighted for accelerated deployment of solar PV, wind, and grid infrastructure in harmony with nature. The Sunthetics CHP2X approach exemplifies these principles by demonstrating how renewables can scale quickly while remaining safe, efficient, and environmentally integrated.
 
 ![Bild 2025-09-03 kl  09 33](https://github.com/user-attachments/assets/dfd80886-f3fa-4cd3-b680-b9c80c680713)
