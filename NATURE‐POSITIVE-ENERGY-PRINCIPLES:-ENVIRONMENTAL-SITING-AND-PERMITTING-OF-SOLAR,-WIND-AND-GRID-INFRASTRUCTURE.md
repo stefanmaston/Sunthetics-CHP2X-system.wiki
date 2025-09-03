@@ -1,5 +1,7 @@
 ## Summary and background
 
+![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/f5867deb-29a2-4c22-a09d-e961cfbfde3b)
+
 There are three main interlinked threats to human activities and the natural environment caused by the continuous use of fossil fuels. These threats are climate change, loss of biodiversity, and pollution. Failure to address them will lead to irreversible and unprecedented consequences for both humans and ecosystems worldwide (UNFCCC, 2022). The most critical action is therefore to replace fossil fuels with renewable energy sources across all sectors.
 
 By 2030, in line with the Paris Agreement and the COP28 UAE Consensus, the global installed renewable electricity capacity must triple. According to the International Renewable Energy Agency (IRENA), the 1.5°C pathway requires a rapid decarbonisation of the energy sector driven primarily by renewable energy—especially solar photovoltaic (PV) and wind—combined with efficiency improvements and electrification. At the same time, under the Kunming-Montreal Global Biodiversity Framework (GBF), the majority of countries have committed to halting and reversing nature loss by the end of this decade (CBD, 2024). These climate and biodiversity commitments are inseparable and must be addressed through integrated cross-sectoral planning that considers environmental, social, and economic dimensions.
@@ -11,6 +13,7 @@ The Sunthetics CHP2X system contributes directly to this transformation by integ
 ## the six principles
 To guide this transition, six principles can be highlighted for accelerated deployment of solar PV, wind, and grid infrastructure in harmony with nature. The Sunthetics CHP2X approach exemplifies these principles by demonstrating how renewables can scale quickly while remaining safe, efficient, and environmentally integrated.
 
+![Bild 2025-09-03 kl  09 33](https://github.com/user-attachments/assets/dfd80886-f3fa-4cd3-b680-b9c80c680713)
 
 ### Principle 1: Accelerate nature-positive energy development
 To achieve the necessary increase in the rate of renewables roll-out and supporting grid infrastructure,
@@ -51,6 +54,8 @@ done fast, but it must be carried out responsibly to prevent environmental damag
 
 The urgent global need to mitigate climate change, halt biodiversity loss, and reduce pollution requires energy solutions that are not only renewable, but also safe, efficient, and integrative. The Sunthetics CHP2X technology directly supports these planetary goals by combining solar-driven energy capture with methanol-based storage and high-efficiency combined heat and power generation.
 
+![Bild 2025-08-23 kl  10 47](https://github.com/user-attachments/assets/0f9070a9-24ec-4257-a65e-c3c58e41f719)
+
 By eliminating the need for hydrogen compression and long-term fuel storage, the system minimizes safety risks and lowers capital costs, enabling faster and broader deployment of renewable capacity. Its modular design achieves a high energy yield per hectare, ensuring that land use is efficient and aligned with biodiversity protection. Furthermore, by distributing carbon-neutral methanol on a daily basis, the system provides a reliable and flexible energy vector that supports industrial, commercial, and community needs without adding to environmental burdens.
 
 In practice, this means that Sunthetics CHP2X can serve as a bridge between climate commitments and biodiversity safeguards, delivering clean energy while respecting ecological and social contexts. Its implementation accelerates decarbonisation, strengthens energy security, and creates tangible benefits for local stakeholders. In short, Sunthetics CHP2X offers a scalable pathway towards a sustainable energy future—one that meets planetary needs and contributes to the resilience of both human societies and natural systems.
@@ -64,6 +69,8 @@ For policymakers and planners, Sunthetics CHP2X represents a scalable pathway th
 ### Conclusion: Sunthetics CHP2X as a Scalable Investment Opportunity
 
 The energy transition requires technologies that are both climate-aligned and commercially viable. Sunthetics CHP2X answers this need by combining solar thermal energy, methanol-based storage, and CHP generation in a single integrated, modular platform. The system eliminates costly compression and storage infrastructure, significantly reducing CAPEX while maintaining safety and reliability. With yields up to three times higher per hectare than conventional systems, Sunthetics CHP2X offers outstanding land-use efficiency and strong returns on investment.
+
+![Bild 2025-09-03 kl  09 43](https://github.com/user-attachments/assets/0050159b-16bb-4640-bdca-61495de9195a)
 
 For investors, the technology provides multiple revenue streams—from methanol, oxygen, and water sales to power generation—while supporting global climate and biodiversity commitments. Its modularity enables fast replication and scaling, making it a robust financial vehicle for both local and international energy markets. In short, Sunthetics CHP2X is not only a climate solution—it is a profitable and future-proof investment.
 
