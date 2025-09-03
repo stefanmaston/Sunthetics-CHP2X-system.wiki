@@ -19,3 +19,6 @@
 [Sunthetics_CHP2X_10x_Efficiency_Report.pdf](https://github.com/user-attachments/files/21843460/Sunthetics_CHP2X_10x_Efficiency_Report.pdf)
 
 [Sunthetics System Design.pdf](https://github.com/user-attachments/files/21843847/Sunthetics.System.Design.pdf)
+
+[IRENA_PAR_Coalition_Nature_positive_energy_principles_2025.pdf](https://github.com/user-attachments/files/22113004/IRENA_PAR_Coalition_Nature_positive_energy_principles_2025.pdf)
+
