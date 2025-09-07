@@ -12,4 +12,4 @@ You can try to adjust the calculation model yourself, use the link below.
 
 https://g.co/gemini/share/6c7d9ede364b
 
-_Note: The above is an example of possibilities and the estimated financial numbers, and it is not a investment advice, and subject to changes in many details including but not limited to localization, sizing of plant, and other items outside of our control. _
+_Note: The above is an example of possibilities and the estimated financial numbers, and it is not a investment advice, and subject to changes in many details including but not limited to localization, sizing of plant, and other items outside of our control._
