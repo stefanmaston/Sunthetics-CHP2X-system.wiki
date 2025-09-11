@@ -24,6 +24,7 @@
 
 [Report-Global-Electricity-Review-2024-compressed.pdf](https://github.com/user-attachments/files/22146977/Report-Global-Electricity-Review-2024-compressed.pdf)
 
-[Sunthetics Smart Contracts EN.pdf](https://github.com/user-attachments/files/22274603/Sunthetics.Smart.Contracts.EN.pdf)
+[Sunthetics Smart Contracts EN.pdf](https://github.com/user-attachments/files/22274642/Sunthetics.Smart.Contracts.EN.pdf)
+
 
 
