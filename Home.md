@@ -1,4 +1,4 @@
-Welcome to the Sunthetics-CHP2X-system wiki!
+Welcome to the Sunthetics-CHP2X-system Wiki by www.sunthetics.se! 
 
 ## Navigate pages and documents on the right side menu --> 
 
