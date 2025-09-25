@@ -2,7 +2,8 @@ Welcome to the Sunthetics-CHP2X-system Wiki by www.sunthetics.se!
 
 ## Navigate pages and documents on the right side menu --> 
 
-![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/3eac5e01-5a55-40ce-906e-de5a482a4624)
+![Bild 2025-09-25 kl  19 37](https://github.com/user-attachments/assets/75dc959d-df83-41f7-b7f9-29516e4a8004)
+
 
 ## Summary of the Sunthetics Open Source Energy system 
 
