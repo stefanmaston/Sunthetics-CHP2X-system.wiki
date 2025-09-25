@@ -1,6 +1,6 @@
 ## Summary and background
 
-![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/f5867deb-29a2-4c22-a09d-e961cfbfde3b)
+![Bild 2025-09-25 kl  19 37](https://github.com/user-attachments/assets/3ff36367-9fc5-4636-9c97-3dd97566cc6e)
 
 There are three main interlinked threats to human activities and the natural environment caused by the continuous use of fossil fuels. These threats are climate change, loss of biodiversity, and pollution. Failure to address them will lead to irreversible and unprecedented consequences for both humans and ecosystems worldwide (UNFCCC, 2022). The most critical action is therefore to replace fossil fuels with renewable energy sources across all sectors.
 
