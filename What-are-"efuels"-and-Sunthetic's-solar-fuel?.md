@@ -1,5 +1,5 @@
 
-![Bild 2025-08-26 kl  16 44](https://github.com/user-attachments/assets/e1459758-03fe-4f05-b253-dca331115b4d)
+![Bild 2025-09-25 kl  19 37](https://github.com/user-attachments/assets/e9b1fb0f-95e7-45bc-bca2-40d0f7271ae6)
 
 ### What is electrofuel?
 Electrofuels, often referred to as e-fuels, are synthetic fuels that act as drop-in substitutes for fossil fuels. They are manufactured 
