@@ -4,6 +4,8 @@
 
 [Maston CHP2X module EN datasheet.pdf](https://github.com/user-attachments/files/21834971/Maston.CHP2X.module.EN.datasheet.pdf)
 
+[The Hypercar of solar.pdf](https://github.com/user-attachments/files/22709315/The.Hypercar.of.solar.pdf)
+
 [The WinWinWin EN.pdf](https://github.com/user-attachments/files/22343870/The.WinWinWin.EN.pdf)
 
 [Solar-Heat-Worldwide-2025.pdf](https://github.com/user-attachments/files/21835029/Solar-Heat-Worldwide-2025.pdf)
