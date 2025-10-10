@@ -8,6 +8,8 @@
 
 [The WinWinWin EN.pdf](https://github.com/user-attachments/files/22343870/The.WinWinWin.EN.pdf)
 
+[Sunthetics Revenue Sharing System.pdf](https://github.com/user-attachments/files/22849258/Sunthetics.Revenue.Sharing.System.pdf)
+
 [Solar-Heat-Worldwide-2025.pdf](https://github.com/user-attachments/files/21835029/Solar-Heat-Worldwide-2025.pdf)
 
 [Sunthetics_Investor_Deck_Narrative.pdf](https://github.com/user-attachments/files/21836715/Sunthetics_Investor_Deck_Narrative.pdf)
