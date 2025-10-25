@@ -1,4 +1,6 @@
 
+![Bild 2025-10-25 kl  15 36](https://github.com/user-attachments/assets/b05f06d3-0ec9-4132-87d5-5f98619640dc)
+
 ![Bild 2025-09-03 kl  09 43](https://github.com/user-attachments/assets/216cba54-b753-44b0-b3fb-5893362604d5)
 
 In the Sunthetics production plant we arrange a large site with a solar field producing energy and folioing the concept of IRENA and others to co-utilize the plant site we can produce a range of commodities as solar fuel (methanol alcohol), oxygen, drinking water, crop revenue, animal revenue etc. The total revenues in doing this is illustrated as an estimated example of typical income in the graf below. 
