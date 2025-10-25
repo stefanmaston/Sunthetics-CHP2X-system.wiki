@@ -1,5 +1,6 @@
 
-![Bild 2025-09-25 kl  19 37](https://github.com/user-attachments/assets/ea8605dc-8673-49d2-80fd-f446fd1771e2)
+![Bild 2025-10-25 kl  15 36](https://github.com/user-attachments/assets/5abf2e5e-481f-46d1-bb25-1d4b73bfdadb)
+
 
 # Summary
 
