@@ -1,5 +1,6 @@
 
-![Bild 2025-09-25 kl  19 37](https://github.com/user-attachments/assets/aa8ea8f2-4802-4095-9747-f57e2ce9e048)
+![Bild 2025-10-25 kl  15 36](https://github.com/user-attachments/assets/08f1f801-9aa7-4eef-a893-af4d1ccd4b95)
+
 
 ## Content
 1.	Background and purpose of Sunthetics CHP2X power plant design
