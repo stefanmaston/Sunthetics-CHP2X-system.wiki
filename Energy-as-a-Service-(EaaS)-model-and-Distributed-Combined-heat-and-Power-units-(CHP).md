@@ -1,5 +1,6 @@
 
-![Bild 2025-09-25 kl  19 37](https://github.com/user-attachments/assets/03c2dfb2-ec37-4758-8b04-da48cea2bf63)
+![Bild 2025-10-25 kl  15 36](https://github.com/user-attachments/assets/32273a18-7ec6-4fb6-973d-70609e78b1d4)
+
 
 Distributed Combined heat and Power units (CHP) and the Energy as a Service (EaaS) model is developed to enable anyone to install and use their own power generators in their house or facility, and achieve independence from power grid blackouts, high fuel prices, high electricity prices, short service life of low cost gensets, and many other limitations in smart grid interactive functionality. 
 
