@@ -1,5 +1,5 @@
 
-![Bild 2025-09-25 kl  19 37](https://github.com/user-attachments/assets/248a8894-c0c1-473e-a81a-f3e940d39e51)
+![Bild 2025-10-25 kl  15 36](https://github.com/user-attachments/assets/20c9b061-315a-4ebf-909c-db7f480fee85)
 
 ## Sunthetics CHP2X as an Open Source Energy Project
 
