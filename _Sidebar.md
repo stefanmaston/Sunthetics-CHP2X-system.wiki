@@ -32,5 +32,6 @@
 
 [Sunthetics Smart Contracts EN.pdf](https://github.com/user-attachments/files/22274642/Sunthetics.Smart.Contracts.EN.pdf)
 
+[Reverse_Salient_Map_v0.1_Sunthetics.pdf](https://github.com/user-attachments/files/25458866/Reverse_Salient_Map_v0.1_Sunthetics.pdf)
 
 
