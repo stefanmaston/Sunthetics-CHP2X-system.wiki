@@ -36,3 +36,4 @@
 
 [Sunthetics CHP2X energy economy.pdf](https://github.com/user-attachments/files/27771851/Sunthetics.CHP2X.energy.economy.pdf)
 
+[Sunthetics_Unit_Economics_Appendix_3.pdf](https://github.com/user-attachments/files/27796005/Sunthetics_Unit_Economics_Appendix_3.pdf)
