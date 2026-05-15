@@ -1,6 +1,6 @@
 # Documents
 
-[MASTON CSP module EN datasheet 2025.pdf](https://github.com/user-attachments/files/21834970/MASTON.CSP.module.EN.datasheet.2025.pdf)
+[Sunthetics_TertiaryHeliostat_Datasheet.pdf](https://github.com/user-attachments/files/27797185/Sunthetics_TertiaryHeliostat_Datasheet.pdf)
 
 [Sunthetics_S5_Residential_Datasheet.pdf](https://github.com/user-attachments/files/27796348/Sunthetics_S5_Residential_Datasheet.pdf)
 
