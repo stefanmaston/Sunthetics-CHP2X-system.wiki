@@ -1,6 +1,7 @@
 # Documents
 
-[Sunthetics_TertiaryHeliostat_Datasheet.pdf](https://github.com/user-attachments/files/27797185/Sunthetics_TertiaryHeliostat_Datasheet.pdf)
+[Sunthetics_TertiaryHeliostat_Datasheet.pdf](https://github.com/user-attachments/files/27797668/Sunthetics_TertiaryHeliostat_Datasheet.pdf)
+
 
 [Sunthetics_S5_Residential_Datasheet.pdf](https://github.com/user-attachments/files/27796348/Sunthetics_S5_Residential_Datasheet.pdf)
 
