@@ -2,7 +2,17 @@
 
 [MASTON CSP module EN datasheet 2025.pdf](https://github.com/user-attachments/files/21834970/MASTON.CSP.module.EN.datasheet.2025.pdf)
 
-[Maston CHP2X module EN datasheet.pdf](https://github.com/user-attachments/files/21834971/Maston.CHP2X.module.EN.datasheet.pdf)
+[Sunthetics_S5_Residential_Datasheet.pdf](https://github.com/user-attachments/files/27796348/Sunthetics_S5_Residential_Datasheet.pdf)
+
+[Sunthetics_S10_Small_Commercial_Datasheet.pdf](https://github.com/user-attachments/files/27796350/Sunthetics_S10_Small_Commercial_Datasheet.pdf)
+
+[Sunthetics_S100_Commercial_Datasheet.pdf](https://github.com/user-attachments/files/27796355/Sunthetics_S100_Commercial_Datasheet.pdf)
+
+[Sunthetics_S1000_Industrial_Datasheet.pdf](https://github.com/user-attachments/files/27796359/Sunthetics_S1000_Industrial_Datasheet.pdf)
+
+[Sunthetics_CHP2X20_Container_Datasheet.pdf](https://github.com/user-attachments/files/27796377/Sunthetics_CHP2X20_Container_Datasheet.pdf)
+
+[Sunthetics_CHP2X40_Container_Datasheet.pdf](https://github.com/user-attachments/files/27796381/Sunthetics_CHP2X40_Container_Datasheet.pdf)
 
 [The Hypercar of solar.pdf](https://github.com/user-attachments/files/22709315/The.Hypercar.of.solar.pdf)
 
